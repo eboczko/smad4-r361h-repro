@@ -1,0 +1,197 @@
+                     :-) GROMACS - gmx pdb2gmx, 2025.4 (-:
+
+Executable:   /usr/local/gromacs2025.4/bin/gmx
+Data prefix:  /usr/local/gromacs2025.4
+Working dir:  /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300
+Command line:
+  gmx pdb2gmx -f 02_prepared/WT/gromacs_inputs/smad4B_WT.pdb -o 03_wt/topology_B/processed.pdb -p 03_wt/topology_B/topol.top -i 03_wt/topology_B/posre.itp -ff charmm36-sp2local -water tip3p -ignh
+
+Opening force field file ./charmm36-sp2local.ff/aminoacids.r2b
+Opening force field file ./charmm36-sp2local.ff/carb.r2b
+Opening force field file ./charmm36-sp2local.ff/cgenff.r2b
+Opening force field file ./charmm36-sp2local.ff/ethers.r2b
+Opening force field file ./charmm36-sp2local.ff/lipid.r2b
+Opening force field file ./charmm36-sp2local.ff/metals.r2b
+Opening force field file ./charmm36-sp2local.ff/na.r2b
+Opening force field file ./charmm36-sp2local.ff/silicates.r2b
+Opening force field file ./charmm36-sp2local.ff/solvent.r2b
+there were 0 atoms with zero occupancy and 51 atoms with          occupancy unequal to one (out of 1782 atoms). Check your pdb file.
+Opening force field file ./charmm36-sp2local.ff/atomtypes.atp
+Opening force field file ./charmm36-sp2local.ff/aminoacids.rtp
+Opening force field file ./charmm36-sp2local.ff/carb.rtp
+Opening force field file ./charmm36-sp2local.ff/cgenff.rtp
+Opening force field file ./charmm36-sp2local.ff/ethers.rtp
+Opening force field file ./charmm36-sp2local.ff/lipid.rtp
+Opening force field file ./charmm36-sp2local.ff/metals.rtp
+Opening force field file ./charmm36-sp2local.ff/na.rtp
+Opening force field file ./charmm36-sp2local.ff/silicates.rtp
+Opening force field file ./charmm36-sp2local.ff/solvent.rtp
+Opening force field file ./charmm36-sp2local.ff/aminoacids.hdb
+Opening force field file ./charmm36-sp2local.ff/carb.hdb
+Opening force field file ./charmm36-sp2local.ff/cgenff.hdb
+Opening force field file ./charmm36-sp2local.ff/ethers.hdb
+Opening force field file ./charmm36-sp2local.ff/lipid.hdb
+Opening force field file ./charmm36-sp2local.ff/metals.hdb
+Opening force field file ./charmm36-sp2local.ff/na.hdb
+Opening force field file ./charmm36-sp2local.ff/silicates.hdb
+Opening force field file ./charmm36-sp2local.ff/solvent.hdb
+Opening force field file ./charmm36-sp2local.ff/aminoacids.n.tdb
+Opening force field file ./charmm36-sp2local.ff/carb.n.tdb
+Opening force field file ./charmm36-sp2local.ff/cgenff.n.tdb
+Opening force field file ./charmm36-sp2local.ff/ethers.n.tdb
+Opening force field file ./charmm36-sp2local.ff/lipid.n.tdb
+Opening force field file ./charmm36-sp2local.ff/metals.n.tdb
+Opening force field file ./charmm36-sp2local.ff/na.n.tdb
+Opening force field file ./charmm36-sp2local.ff/silicates.n.tdb
+Opening force field file ./charmm36-sp2local.ff/solvent.n.tdb
+Opening force field file ./charmm36-sp2local.ff/aminoacids.c.tdb
+Opening force field file ./charmm36-sp2local.ff/carb.c.tdb
+Opening force field file ./charmm36-sp2local.ff/cgenff.c.tdb
+Opening force field file ./charmm36-sp2local.ff/ethers.c.tdb
+Opening force field file ./charmm36-sp2local.ff/lipid.c.tdb
+Opening force field file ./charmm36-sp2local.ff/metals.c.tdb
+Opening force field file ./charmm36-sp2local.ff/na.c.tdb
+Opening force field file ./charmm36-sp2local.ff/silicates.c.tdb
+Opening force field file ./charmm36-sp2local.ff/solvent.c.tdb
+Analysing hydrogen-bonding network for automated assignment of histidine
+ protonation. 348 donors and 325 acceptors were found.
+There are 489 hydrogen bonds
+Will use HISE for residue 317
+Will use HISE for residue 371
+Will use HISE for residue 382
+Will use HISE for residue 405
+Will use HISE for residue 427
+Will use HISE for residue 444
+Will use HISE for residue 528
+Will use HISE for residue 530
+Will use HISE for residue 541
+9 out of 9 lines of specbond.dat converted successfully
+Special Atom Distance matrix:
+                  HIS317  CYS324  MET331  CYS345  CYS363  HIS371  HIS382
+                   NE232    SG92   SD150   SG254   SG386  NE2446  NE2540
+  CYS324    SG92   1.804
+  MET331   SD150   3.688   2.382
+  CYS345   SG254   2.121   0.973   3.094
+  CYS363   SG386   3.099   1.486   2.227   1.374
+  HIS371  NE2446   3.582   2.605   1.181   3.170   2.312
+  HIS382  NE2540   4.365   2.631   1.602   2.952   1.782   2.324
+  CYS391   SG604   1.707   0.789   3.032   1.138   2.089   3.367   3.168
+  CYS401   SG683   3.488   1.743   2.049   2.126   1.634   2.870   1.422
+  HIS405  NE2715   4.233   2.478   1.707   2.847   1.861   2.586   0.510
+  HIS427  NE2886   3.168   2.006   2.288   2.790   2.791   3.224   2.579
+  CYS443  SG1022   1.672   1.430   2.833   2.242   2.847   3.265   3.480
+  HIS444 NE21032   1.562   2.095   3.730   2.689   3.574   4.081   4.358
+  MET447  SD1059   1.438   1.704   3.064   2.485   3.148   3.377   3.852
+  CYS499  SG1393   1.443   1.299   2.659   2.154   2.707   2.962   3.425
+  MET503  SD1427   2.778   1.097   1.728   1.778   1.506   2.415   1.772
+  CYS523  SG1589   3.468   1.845   0.937   2.391   1.428   1.661   0.992
+  HIS528 NE21638   1.744   1.099   1.973   2.013   2.181   2.122   2.883
+  HIS530 NE21656   1.256   0.663   2.555   1.330   1.935   2.569   3.114
+  HIS541 NE21747   0.907   2.318   3.719   2.879   3.661   3.636   4.670
+  MET543  SD1761   1.798   2.438   3.327   3.249   3.804   3.539   4.387
+                  CYS391  CYS401  HIS405  HIS427  CYS443  HIS444  MET447
+                   SG604   SG683  NE2715  NE2886  SG1022 NE21032  SD1059
+  CYS401   SG683   1.999
+  HIS405  NE2715   2.918   1.020
+  HIS427  NE2886   2.001   1.525   2.173
+  CYS443  SG1022   1.234   2.411   3.207   1.580
+  HIS444 NE21032   1.644   3.203   4.068   2.313   0.910
+  MET447  SD1059   1.537   2.852   3.609   1.991   0.470   0.736
+  CYS499  SG1393   1.302   2.485   3.208   1.800   0.419   1.120   0.464
+  MET503  SD1427   1.501   0.801   1.506   1.289   1.745   2.596   2.148
+  CYS523  SG1589   2.473   1.248   1.029   2.036   2.633   3.528   2.958
+  HIS528 NE21638   1.585   2.261   2.774   1.958   1.200   1.964   1.284
+  HIS530 NE21656   1.090   2.348   3.007   2.343   1.336   1.888   1.425
+  HIS541 NE21747   2.275   3.847   4.529   3.207   1.683   1.488   1.263
+  MET543  SD1761   2.387   3.543   4.181   2.523   1.278   1.269   0.868
+                  CYS499  MET503  CYS523  HIS528  HIS530  HIS541
+                  SG1393  SD1427  SG1589 NE21638 NE21656 NE21747
+  MET503  SD1427   1.744
+  CYS523  SG1589   2.518   1.083
+  HIS528 NE21638   0.853   1.460   1.910
+  HIS530 NE21656   1.050   1.618   2.227   0.829
+  HIS541 NE21747   1.434   3.083   3.710   1.808   1.733
+  MET543  SD1761   1.164   2.811   3.449   1.688   2.033   1.136
+Opening force field file ./charmm36-sp2local.ff/aminoacids.arn
+Before cleaning: 9343 pairs
+Before cleaning: 9478 dihedrals
+
+GROMACS reminds you: "Sie haben also recht gehabt, Sie Spitzbube. [You were right after all, you rascal.]" (Albert Einstein (letter to Wolfgang Pauli))
+
+Using the Charmm36-sp2local force field in directory ./charmm36-sp2local.ff
+
+going to rename ./charmm36-sp2local.ff/aminoacids.r2b
+
+going to rename ./charmm36-sp2local.ff/carb.r2b
+
+going to rename ./charmm36-sp2local.ff/cgenff.r2b
+
+going to rename ./charmm36-sp2local.ff/ethers.r2b
+
+going to rename ./charmm36-sp2local.ff/lipid.r2b
+
+going to rename ./charmm36-sp2local.ff/metals.r2b
+
+going to rename ./charmm36-sp2local.ff/na.r2b
+
+going to rename ./charmm36-sp2local.ff/silicates.r2b
+
+going to rename ./charmm36-sp2local.ff/solvent.r2b
+Reading 02_prepared/WT/gromacs_inputs/smad4B_WT.pdb...
+Read '', 1782 atoms
+
+Analyzing pdb file
+Splitting chemical chains based on TER records or chain id changing.
+
+There are 1 chains and 0 blocks of water and 233 residues with 1782 atoms
+
+  chain  #res #atoms
+
+  1 'B'   233   1782  
+
+there were 0 atoms with zero occupancy and 51 atoms with          occupancy unequal to one (out of 1782 atoms). Check your pdb file.
+
+Reading residue database... (Charmm36-sp2local)
+
+Processing chain 1 'B' (1782 atoms, 233 residues)
+
+Identified residue ILE314 as a starting terminus.
+
+Identified residue ALA546 as a ending terminus.
+Start terminus ILE-314: NH3+
+End terminus ALA-546: COO-
+
+Checking for duplicate atoms....
+
+Generating any missing hydrogen atoms and/or adding termini.
+
+Now there are 233 residues with 3536 atoms
+
+Making bonds...
+
+Number of bonds was 3580, now 3580
+
+Generating angles, dihedrals and pairs...
+
+Making cmap torsions...
+
+There are  231 cmap torsion pairs
+
+There are 9478 dihedrals,  649 impropers, 6466 angles
+          9289 pairs,     3580 bonds and     0 virtual sites
+
+Total mass 25362.163 a.m.u.
+
+Total charge -3.000 e
+
+Writing topology
+
+Writing coordinate file...
+
+		--------- PLEASE NOTE ------------
+
+You have successfully generated a topology from: 02_prepared/WT/gromacs_inputs/smad4B_WT.pdb.
+
+The Charmm36-sp2local force field and the tip3p water model are used.
+
+		--------- ETON ESAELP ------------

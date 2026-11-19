@@ -1,0 +1,84 @@
+# ======================================================================
+# charmm2gmx.in  —  reconstructed build recipe for charmm36-sp2local.ff
+# ======================================================================
+# The original input file was not retained on the build machine. This file
+# is RECONSTRUCTED from the provenance recorded in
+#     charmm36-sp2local.ff/forcefield.doc
+# which lists every CHARMM toppar/stream file that went into the conversion.
+#
+# Tool:   awacha charmm2gmx, version 0.7.dev45+g7b82040  (2022-12-08)
+#         https://gitlab.com/awacha/charmm2gmx
+# Source: CHARMM36 July-2022 release (toppar_c36_jul22) + CGenFF 4.6
+#
+# The dianionic phosphoserine used in this study (RESI SP2) is supplied by
+#     stream/prot/toppar_all36_prot_na_combined.str   (flagged below).
+#
+# Run (after installing charmm2gmx and unpacking toppar_c36_jul22):
+#     charmm2gmx convert charmm2gmx.in
+#     charmm2gmx findmissingpars -d     # -> copy result to ffmissingdihedrals.itp
+#     charmm2gmx genhdb                 # -> writes aminoacids.hdb
+# Then (manual, for this project): ensure SEP/SP2 are in residuetypes.dat and
+# rename the crystal residue SEP -> SP2 in the input PDB before pdb2gmx.
+# ======================================================================
+
+toppardir: toppar_c36_jul22
+outputdir: charmm36-sp2local.ff
+bibtexfile: citations.bib
+
+# --- protein (and the phosphoserine) -----------------------------------
+[ prot ]
+prm: par_all36m_prot.prm
+rtf: top_all36_prot.rtf
++str: stream/prot/toppar_all36_prot_heme.str
++str: stream/prot/toppar_all36_prot_c36m_d_aminoacids.str
++str: stream/prot/toppar_all36_prot_modify_res.str
++str: stream/prot/toppar_all36_prot_retinol.str
++str: stream/prot/toppar_all36_prot_arg0.str
++str: stream/prot/toppar_all36_prot_fluoro_alkanes.str
++str: stream/prot/toppar_all36_prot_na_combined.str     # <-- defines RESI SP2 (dianionic phosphoserine)
++str: stream/prot/toppar_all36_prot_model.str
+
+# --- CGenFF (small-molecule ligands) -----------------------------------
+[ cgenff ]
+prm: par_all36_cgenff.prm
+rtf: top_all36_cgenff.rtf
+
+# --- water + ions ------------------------------------------------------
+[ solvent ]
++str: toppar_water_ions.str
++str: stream/misc/toppar_ions_won.str
+
+# ======================================================================
+# The stock conversion recorded in forcefield.doc ALSO included the
+# sections below. They are not required for the SMAD3-SMAD4 protein +
+# drug systems in this study, but are listed for exact fidelity to the
+# distributed force field. Uncomment/populate if you need them.
+# ======================================================================
+#
+# [ lipid ]
+#   prm: par_all36_lipid.prm
+#   rtf: top_all36_lipid.rtf
+#   +str: stream/lipid/toppar_all36_lipid_bacterial.str
+#   +str: stream/lipid/toppar_all36_lipid_cardiolipin.str
+#   +str: stream/lipid/toppar_all36_lipid_cholesterol.str
+#   +str: stream/lipid/toppar_all36_lipid_detergent.str
+#   +str: stream/lipid/toppar_all36_lipid_ether.str
+#   +str: stream/lipid/toppar_all36_lipid_inositol.str
+#   +str: stream/lipid/toppar_all36_lipid_lps.str
+#   +str: stream/lipid/toppar_all36_lipid_miscellaneous.str
+#   +str: stream/lipid/toppar_all36_lipid_prot.str
+#   +str: stream/lipid/toppar_all36_lipid_sphingo.str
+#   +str: stream/lipid/toppar_all36_lipid_yeast.str
+#
+# [ silicates ]
+#   rtf: silicates/toppar/top_silicates.inp
+#   prm: silicates/toppar/par_silicates.inp
+#
+# [ metals ]
+#   rtf: metals/CHARMM_METAL/top_all22_prot_metals.inp
+#   prm: metals/CHARMM_METAL/par_all22_prot_metals.inp
+#
+# [ na ]   (nucleic acids — section present in forcefield.doc; file list
+#           was truncated in the provenance dump, complete from the c36
+#           release if needed)
+# ======================================================================

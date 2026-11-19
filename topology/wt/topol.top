@@ -1,0 +1,14 @@
+#include "charmm36-sp2local.ff/forcefield.itp"
+#include "chain_A.itp"
+#include "chain_B.itp"
+#include "chain_C.itp"
+#include "charmm36-sp2local.ff/tip3p.itp"
+#include "charmm36-sp2local.ff/ions.itp"
+
+[ system ]
+1U7F WT trimer
+
+[ molecules ]
+Protein_chain_A 1
+Protein_chain_B 1
+Protein_chain_C 1

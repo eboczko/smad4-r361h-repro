@@ -1,0 +1,4 @@
+Source: /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300/05_analysis/mmpbsa_gb_pairwise_20_100ns/04_R361H
+Five evenly spaced inspection snapshots, not cluster representatives.
+Full protein trimer retained; coordinates from processed analysis trajectory.
+Centers are provisional His/Asp group midpoints, not validated docking boxes.

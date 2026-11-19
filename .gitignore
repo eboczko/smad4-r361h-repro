@@ -1,0 +1,6 @@
+*.xtc
+*.trr
+*.tpr
+*.cpt
+*.edr
+.DS_Store

@@ -1,0 +1,40 @@
+integrator = md
+dt = 0.002
+nsteps = 500000
+continuation = yes
+
+constraints = h-bonds
+constraint-algorithm = lincs
+lincs-iter = 1
+lincs-order = 4
+
+cutoff-scheme = Verlet
+nstlist = 20
+rlist = 1.2
+coulombtype = PME
+rcoulomb = 1.2
+vdwtype = Cut-off
+vdw-modifier = Force-switch
+rvdw-switch = 1.0
+rvdw = 1.2
+DispCorr = no
+pbc = xyz
+
+tcoupl = V-rescale
+tc-grps = Protein Water_and_ions
+tau-t = 1.0 1.0
+ref-t = 310 310
+pcoupl = C-rescale
+
+gen-vel = no
+ld-seed = 20260931
+
+nstenergy = 500
+nstlog = 500
+nstxout-compressed = 5000
+comm-mode = Linear
+nstcomm = 100
+pcoupltype = isotropic
+tau-p = 5.0
+ref-p = 1.0
+compressibility = 4.5e-5

@@ -1,0 +1,180 @@
+                     :-) GROMACS - gmx pdb2gmx, 2025.4 (-:
+
+Executable:   /usr/local/gromacs2025.4/bin/gmx
+Data prefix:  /usr/local/gromacs2025.4
+Working dir:  /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300
+Command line:
+  gmx pdb2gmx -f 02_prepared/WT/gromacs_inputs/smad3A.pdb -o 03_wt/topology_A/processed.pdb -p 03_wt/topology_A/topol.top -i 03_wt/topology_A/posre.itp -ff charmm36-sp2local -water tip3p -ignh
+
+Opening force field file ./charmm36-sp2local.ff/aminoacids.r2b
+Opening force field file ./charmm36-sp2local.ff/carb.r2b
+Opening force field file ./charmm36-sp2local.ff/cgenff.r2b
+Opening force field file ./charmm36-sp2local.ff/ethers.r2b
+Opening force field file ./charmm36-sp2local.ff/lipid.r2b
+Opening force field file ./charmm36-sp2local.ff/metals.r2b
+Opening force field file ./charmm36-sp2local.ff/na.r2b
+Opening force field file ./charmm36-sp2local.ff/silicates.r2b
+Opening force field file ./charmm36-sp2local.ff/solvent.r2b
+All occupancies are one
+Opening force field file ./charmm36-sp2local.ff/atomtypes.atp
+Opening force field file ./charmm36-sp2local.ff/aminoacids.rtp
+Opening force field file ./charmm36-sp2local.ff/carb.rtp
+Opening force field file ./charmm36-sp2local.ff/cgenff.rtp
+Opening force field file ./charmm36-sp2local.ff/ethers.rtp
+Opening force field file ./charmm36-sp2local.ff/lipid.rtp
+Opening force field file ./charmm36-sp2local.ff/metals.rtp
+Opening force field file ./charmm36-sp2local.ff/na.rtp
+Opening force field file ./charmm36-sp2local.ff/silicates.rtp
+Opening force field file ./charmm36-sp2local.ff/solvent.rtp
+Opening force field file ./charmm36-sp2local.ff/aminoacids.hdb
+Opening force field file ./charmm36-sp2local.ff/carb.hdb
+Opening force field file ./charmm36-sp2local.ff/cgenff.hdb
+Opening force field file ./charmm36-sp2local.ff/ethers.hdb
+Opening force field file ./charmm36-sp2local.ff/lipid.hdb
+Opening force field file ./charmm36-sp2local.ff/metals.hdb
+Opening force field file ./charmm36-sp2local.ff/na.hdb
+Opening force field file ./charmm36-sp2local.ff/silicates.hdb
+Opening force field file ./charmm36-sp2local.ff/solvent.hdb
+Opening force field file ./charmm36-sp2local.ff/aminoacids.n.tdb
+Opening force field file ./charmm36-sp2local.ff/carb.n.tdb
+Opening force field file ./charmm36-sp2local.ff/cgenff.n.tdb
+Opening force field file ./charmm36-sp2local.ff/ethers.n.tdb
+Opening force field file ./charmm36-sp2local.ff/lipid.n.tdb
+Opening force field file ./charmm36-sp2local.ff/metals.n.tdb
+Opening force field file ./charmm36-sp2local.ff/na.n.tdb
+Opening force field file ./charmm36-sp2local.ff/silicates.n.tdb
+Opening force field file ./charmm36-sp2local.ff/solvent.n.tdb
+Opening force field file ./charmm36-sp2local.ff/aminoacids.c.tdb
+Opening force field file ./charmm36-sp2local.ff/carb.c.tdb
+Opening force field file ./charmm36-sp2local.ff/cgenff.c.tdb
+Opening force field file ./charmm36-sp2local.ff/ethers.c.tdb
+Opening force field file ./charmm36-sp2local.ff/lipid.c.tdb
+Opening force field file ./charmm36-sp2local.ff/metals.c.tdb
+Opening force field file ./charmm36-sp2local.ff/na.c.tdb
+Opening force field file ./charmm36-sp2local.ff/silicates.c.tdb
+Opening force field file ./charmm36-sp2local.ff/solvent.c.tdb
+Analysing hydrogen-bonding network for automated assignment of histidine
+ protonation. 313 donors and 287 acceptors were found.
+There are 456 hydrogen bonds
+Will use HISE for residue 249
+Will use HISE for residue 289
+Will use HISE for residue 327
+Will use HISE for residue 399
+9 out of 9 lines of specbond.dat converted successfully
+Special Atom Distance matrix:
+                  CYS233  HIS249  MET255  CYS270  HIS289  CYS307  CYS320
+                    SG52  NE2189   SD229   SG346  NE2495   SG635   SG730
+  HIS249  NE2189   0.915
+  MET255   SD229   0.559   1.144
+  CYS270   SG346   1.504   1.679   1.008
+  HIS289  NE2495   2.616   3.037   2.300   1.806
+  CYS307   SG635   1.747   2.468   1.520   1.623   1.265
+  CYS320   SG730   1.561   2.370   1.802   2.537   2.604   1.470
+  HIS327  NE2798   2.523   2.965   2.876   3.453   3.140   2.485   1.535
+  CYS332   SG830   1.819   2.579   2.001   2.588   2.345   1.335   0.465
+  CYS338   SG871   2.160   2.999   2.021   2.304   1.826   0.760   1.345
+  MET369  SD1120   1.609   2.128   2.086   2.942   3.302   2.312   1.023
+  CYS370  SG1127   1.193   1.502   1.747   2.651   3.413   2.475   1.488
+  MET374  SD1160   0.955   1.683   0.997   1.546   1.880   0.930   1.040
+  CYS394  SG1320   1.853   2.076   1.685   1.395   1.137   1.355   2.200
+  HIS399 NE21369   1.009   1.033   1.468   2.139   2.889   2.216   1.710
+  MET414  SD1490   2.601   2.654   3.158   4.061   4.785   3.857   2.621
+  CYS421  SG1539   3.209   2.877   3.689   4.247   4.726   4.266   3.446
+                  HIS327  CYS332  CYS338  MET369  CYS370  MET374  CYS394
+                  NE2798   SG830   SG871  SD1120  SG1127  SD1160  SG1320
+  CYS332   SG830   1.336
+  CYS338   SG871   2.497   1.212
+  MET369  SD1120   1.311   1.276   2.350
+  CYS370  SG1127   1.932   1.796   2.676   0.762
+  MET374  SD1160   2.001   1.079   1.381   1.546   1.579
+  CYS394  SG1320   2.544   2.018   2.069   2.581   2.553   1.289
+  HIS399 NE21369   1.957   1.857   2.635   1.270   0.850   1.301   1.883
+  MET414  SD1490   2.493   2.905   3.943   1.631   1.446   2.989   3.882
+  CYS421  SG1539   2.622   3.505   4.593   2.550   2.369   3.415   3.661
+                  HIS399  MET414
+                 NE21369  SD1490
+  MET414  SD1490   2.066
+  CYS421  SG1539   2.236   1.980
+Opening force field file ./charmm36-sp2local.ff/aminoacids.arn
+Before cleaning: 8146 pairs
+Before cleaning: 8241 dihedrals
+
+GROMACS reminds you: "There are three types of people: Those who see, those who see when they are shown, and those who do not see." (Leonardo da Vinci)
+
+Using the Charmm36-sp2local force field in directory ./charmm36-sp2local.ff
+
+going to rename ./charmm36-sp2local.ff/aminoacids.r2b
+
+going to rename ./charmm36-sp2local.ff/carb.r2b
+
+going to rename ./charmm36-sp2local.ff/cgenff.r2b
+
+going to rename ./charmm36-sp2local.ff/ethers.r2b
+
+going to rename ./charmm36-sp2local.ff/lipid.r2b
+
+going to rename ./charmm36-sp2local.ff/metals.r2b
+
+going to rename ./charmm36-sp2local.ff/na.r2b
+
+going to rename ./charmm36-sp2local.ff/silicates.r2b
+
+going to rename ./charmm36-sp2local.ff/solvent.r2b
+Reading 02_prepared/WT/gromacs_inputs/smad3A.pdb...
+Read '', 1572 atoms
+
+Analyzing pdb file
+Splitting chemical chains based on TER records or chain id changing.
+
+There are 1 chains and 0 blocks of water and 198 residues with 1572 atoms
+
+  chain  #res #atoms
+
+  1 'A'   198   1572  
+
+All occupancies are one
+
+Reading residue database... (Charmm36-sp2local)
+
+Processing chain 1 'A' (1572 atoms, 198 residues)
+
+Identified residue GLU228 as a starting terminus.
+
+Identified residue SP2425 as a ending terminus.
+Start terminus GLU-228: NH3+
+End terminus SP2-425: COO-
+
+Checking for duplicate atoms....
+
+Generating any missing hydrogen atoms and/or adding termini.
+
+Now there are 198 residues with 3088 atoms
+
+Making bonds...
+
+Number of bonds was 3128, now 3128
+
+Generating angles, dihedrals and pairs...
+
+Making cmap torsions...
+
+There are  196 cmap torsion pairs
+
+There are 8241 dihedrals,  565 impropers, 5612 angles
+          8080 pairs,     3128 bonds and     0 virtual sites
+
+Total mass 22444.467 a.m.u.
+
+Total charge -2.000 e
+
+Writing topology
+
+Writing coordinate file...
+
+		--------- PLEASE NOTE ------------
+
+You have successfully generated a topology from: 02_prepared/WT/gromacs_inputs/smad3A.pdb.
+
+The Charmm36-sp2local force field and the tip3p water model are used.
+
+		--------- ETON ESAELP ------------
