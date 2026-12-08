@@ -182,3 +182,63 @@ between them: `vina` and CGenFF tooling under `miniforge3`; `md_tools` (run/scor
 - Bilastine has no extended-window ΔΔG and no footprint/allostery analysis.
 - Sorafenib is missing its 50–100 ns window.
 - `topology/mut/prep_A.log` and `prep_C.log` (v1 gap, collect with v2).
+
+---
+
+## Path audit, 2026-12-08 (run on YULRADSIMLABP01)
+
+Corrections to the paths above, from an existence check on the workstation.
+
+**Second root.** Scoring and decomposition outputs are **not** under the campaign root.
+They live in **`/home/rad/Desktop/claude_out/`** (17 GB) — e.g.
+`claude_out/fda_<LIG>_S2_142[_ext100|_ext200]/{holo,apo}/full_protein_B_vs_AC/` and
+`claude_out/decomp_clean_20261116/`. Section 4 above should be read against that root.
+
+**Confirmed present and complete**
+
+| Item | Finding |
+|---|---|
+| Clean split decomp | **40 cells intact**: 20 `DECOMP_BA_c8.dat` + 20 `DECOMP_BC_c8.dat` |
+| `mmpbsa_decomp8.in` | `claude_out/decomp_clean_20261116/` |
+| `abc.ndx` | 20 copies, one per decomp dir |
+| `DECOMP_PAIRS.dat` | 16 copies (the earlier merged pairwise decomp) |
+| Backfilled ligand params | **427 `*_parameters.itp`** |
+| 160 ns docking receptor | `06_docking/20_literature_benchmarks/site_discovery_v1/inputs/receptor_160ns.pdbqt` (472 KB) |
+| 100–200 ns productions | `03_wt/production_100_200ns` and `04_R361H/production_100_200ns`, 6.7 GB each |
+| CGenFF conversions | `fda_cgenff_20261103` 132 MB · `fda_cgenff_20261105` 264 KB · 27 `.str` |
+| `scripts/` | 101 files, 876 KB |
+| Pocket-openness set | `eboczko/pocket_analysis_20261109/`, 112 files, 175 MB |
+
+**Absent — resolve before v2**
+
+1. **`Decomp_Bridges_CORRECTED_v3clean.xlsx`** and **`Bridge_Persistence_20261117.xlsx`**
+   are not on the workstation. Both are regenerable from the `.dat` files via
+   `decomp_corrected_sheet_v3_20261117.py` and `bridge_contacts_20261117.py`; regenerate
+   and deposit the script plus the output, not a hand-edited sheet. If either was edited
+   by hand after generation, that version is off-machine and must be recovered first.
+2. **`site_representatives.json`** not found (the 12-representative file behind the
+   original alpha/beta convergence analysis).
+3. **`site_clusters.json` exists only as an audit copy**, at
+   `05_analysis/gon_ABC_followup/audit_20261008_072855/metadata/06_docking/20_literature_benchmarks/pose_consolidation_20261005_082758_438039/site_clusters.json`.
+   The live `06_docking/.../pose_consolidation_20261005_082758` directory is gone. The
+   19-site / 9-convergent survey derives from this file, so deposit the audit copy and
+   label it as the of-record source.
+
+**Two collection traps**
+
+- **Scripts are split across two locations.** `decomp_clean_split_20261116.py` sits loose
+  in `/home/rad/Desktop/`, not in `eboczko/scripts/`. Sweep the Desktop top level for
+  strays as well as the `scripts/` directory.
+- **Do not collect from the evidence mirror.** `/home/rad/Desktop/smad4_remote_inventory_20261019_065135/evidence/`
+  is a full copy of the tree as of 2026-10-19. It contains its own
+  `full_protein_B_vs_AC/` directories (most of the 285 found machine-wide) and will
+  silently supply October snapshots in place of current files. **Exclude
+  `*smad4_remote_inventory*` from every collection command.**
+
+**Scale, for deposit planning**
+
+`07_ligand_md/campaign_builds` is **144 GB**; the lesion sets add ~58 GB
+(`lesion_ens_screen_20261026` 26 GB, `lesion_apo_20261027` 22 GB,
+`lesion_ens_screen_Go_20261026` 9.5 GB); `claude_out` 17 GB. Git takes the inputs,
+parameters, scripts and verdict tables (well under 200 MB); Zenodo takes a **selected**
+trajectory subset with the selection rule stated in the record.
