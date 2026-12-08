@@ -242,3 +242,56 @@ They live in **`/home/rad/Desktop/claude_out/`** (17 GB) — e.g.
 `lesion_ens_screen_Go_20261026` 9.5 GB); `claude_out` 17 GB. Git takes the inputs,
 parameters, scripts and verdict tables (well under 200 MB); Zenodo takes a **selected**
 trajectory subset with the selection rule stated in the record.
+
+---
+
+## What shipped, 2026-12-08
+
+v2 is in this repo. 325 MB, 1700 files, `CHECKSUMS.sha256` covers the whole tree.
+Transfer from the workstation was verified byte-for-byte (1575/1575 files matched their
+pre-transfer checksums).
+
+| Section above | Shipped as | Notes |
+|---|---|---|
+| 1. Frames and receptors | `frame/`, `docking/receptor_160ns.pdbqt` | 142 ns and 160 ns frames dumped `-pbc cluster` over `frame/prot_sp2.ndx` (protein+SP2, 9676 atoms); 58 SP2 lines and 627 CA per frame |
+| 2. Ligand parameters | `params/` (65 MB) | per-batch CGenFF output + the backfilled `<RESN>_parameters.itp` set |
+| 3. Builds and run settings | **Zenodo** | `campaign_builds` is 144 GB; the lesion screens add ~58 GB |
+| 4. MM/GBSA and decomposition | `decomp/` (218 MB) | settings, `abc.ndx`, per-run `reference.pdb` (259 distinct), verdicts. Raw `.dat` → Zenodo |
+| 5. Docking screens | `docking/` | receptor, `redock_results.csv`, wt-vs-mut summaries, `site_clusters_AUDIT_COPY.json` |
+| 6. Pocket openness | `pocket_openness/` | the `.pdb` of mdpocket atoms is gzipped |
+| 7. Analysis scripts | `scripts/eboczko_scripts/`, `scripts/desktop_strays/` | v1's eight apo build scripts stay flat in `scripts/`; they are **not** duplicated in the campaign set |
+| 8. Derived tables | `tables/` | see below |
+| 9. Trajectories | **Zenodo** | ~7.2 GB of scorer trajectories and raw decomp; selection rule to be stated in the Zenodo record |
+
+### Spreadsheets — regenerated, with two deliberate exclusions
+
+Both missing `.xlsx` were regenerated rather than recovered, so the deposit carries
+script-plus-output with no manual step:
+
+- `Decomp_Bridges_CORRECTED_v3.xlsx` and `_v3clean.xlsx` from
+  `decomp_corrected_sheet_v3_20261117.py` and `decomp_corrected_sheet_v3clean_20261208.py`
+  (the latter is the former with the invalid 20–200 aggregate excluded). 149 and 113 data
+  rows; the 36-row difference is 4 ligands × 9 bridges × 1 window. All 40 split cells loaded.
+- `Bridge_Persistence_20261117.xlsx` from `bridge_persistence_sheet_20261208.py`, written
+  against the spec in `decomp_clean_provenance.md` §9 because the original sheet builder was
+  not retained (`bridge_contacts_20261117.py` emits CSV only). 135 whole-window rows
+  (9 bridges × 3 windows × 5 runs) and 810 binned rows (× 18 bins), with the absolute-time
+  offset applied: all 18 bins from 20–30 to 190–200 ns, no collisions.
+
+**Deliberately excluded.** `Decomp_Bridges_CORRECTED.xlsx` (16 Nov) is the **superseded
+within-6 merged** decomposition — the file carrying ZAV's old −5.6 figure that the within-8
+split corrects to **−12.0**. It is not in this repo and should not be cited.
+
+**Open items**
+
+1. `SMAD4_S2_tabulation_20261109*.xlsx` — five near-identical files on the workstation
+   (`_v2`, `_v3`, `_v4`, `_newest`, and the bare name; two byte-identical at 24,652 bytes).
+   None is deposited. Either pick one as of-record and add it, or record that
+   `tables/decomp_table_20261109.csv` supersedes them.
+2. `contact_persystem_20261118.csv` is deposited alongside `bridge_contacts_20261117.csv`.
+   It is **newer** (18 Nov) and adds `state` and `group` columns, and its structure matches
+   the two sheets of the persistence workbook — but **no generating script was found for
+   it**, so the 17 Nov CSV (which has one) remains the of-record source.
+3. Minor numeric discrepancy: `contact_persystem_20261118.csv` gives apo
+   `Arg268C–Asp537B` occupancy **44.7%** at 20–50 ns where the project record says
+   **44.5%**. Quote whichever file the manuscript cites.

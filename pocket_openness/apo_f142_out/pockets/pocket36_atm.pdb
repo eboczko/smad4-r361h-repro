@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    36:
+HEADER 0  - Pocket Score                      : -0.1449
+HEADER 1  - Drug Score                        : 0.0032
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 3.8770
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5129
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 14.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 281.5452
+HEADER 10 - Pocket volume (convex hull)       : 17.7543
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 9.8182
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.3929
+ATOM   2443   CD ARG   385      53.380 100.780 111.890  0.00  0.00           C 0
+ATOM   2473  NH1 ARG   386      57.610  96.320 108.650  0.69  9.84           N 0
+ATOM   2476  NH2 ARG   386      59.000  97.910 108.100  0.44  9.84           N 0
+ATOM   2449  NH1 ARG   385      55.180 100.020 113.960  0.00  0.00           N 0
+ATOM   2472   CZ ARG   386      58.060  97.090 107.780  0.00  0.00           C 0
+ATOM   2437   CB ARG   385      52.320 100.250 109.680  0.00  0.00           C 0
+ATOM   2464   CG ARG   386      55.230  97.590 106.220  0.00  0.00           C 0
+ATOM   2457    N ARG   386      52.160  98.410 107.090  0.50  1.09           N 0
+ATOM   2448   CZ ARG   385      53.910 100.120 114.290  0.00  0.00           C 0
+ATOM   2440   CG ARG   385      52.130 100.280 111.170  0.00  0.00           C 0
+ATOM   2427  CD2 TYR   384      51.090  93.860 110.190  0.00  0.00           C 0
+ATOM   2337   CD LYS   378      58.450  93.070 111.180  0.00  0.00           C 0
+ATOM   2343   NZ LYS   378      59.560  94.120 113.230  0.62  9.84           N 0
+ATOM   2433    N ARG   385      50.620  98.320 109.390  0.70  2.19           N 0
+ATOM   2329   CA LYS   378      56.490  91.190 109.420  0.00  0.00           C 0
+ATOM   2326    O VAL   377      56.410  89.450 111.570  0.48  7.50           O 0
+ATOM   2429  CE2 TYR   384      51.120  92.660 110.960  0.00  0.00           C 0
+ATOM   2355    O GLY   379      53.470  93.510 106.990  0.59  1.07           O 0
+ATOM   2349    N GLY   379      54.100  91.380 108.830  0.60  2.19           N 0
+ATOM   2331   CB LYS   378      57.610  92.220 108.950  0.00  0.00           C 0
+TER
+END

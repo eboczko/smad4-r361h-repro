@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0522
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.1547
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5994
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 23.0833
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 251.1319
+HEADER 10 - Pocket volume (convex hull)       : 8.2607
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3684
+ATOM    537   CA PRO   263      75.020  75.970  99.410  0.00  0.00           C 0
+ATOM    711  CD2 LEU   274      71.240  83.140  97.940  0.00  0.00           C 0
+ATOM    567  ND2 ASN   265      73.040  74.570  93.510  0.00  0.00           N 0
+ATOM    638  CE2 PHE   269      67.580  80.280  97.100  0.00  0.00           C 0
+ATOM    692  CD2 LEU   273      73.150  80.720 101.290  0.00  0.00           C 0
+ATOM    636  CD2 PHE   269      67.330  79.010  97.480  0.00  0.00           C 0
+ATOM    532    O ASP   262      72.860  76.010 101.080  0.38  1.07           O 0
+ATOM    325   CB PHE   248      66.600  78.590  94.040  0.00  0.00           C 0
+ATOM    335  CD2 PHE   248      68.150  76.540  93.980  0.00  0.00           C 0
+ATOM    320    O THR   247      68.740  80.540  91.480  0.55  7.50           O 0
+ATOM    557    O SER   264      71.730  73.530  97.970  0.51  2.14           O 0
+ATOM    337  CE2 PHE   248      68.340  75.200  94.060  0.00  0.00           C 0
+ATOM    621    O ARG   268      68.510  74.310  98.650  0.69  2.14           O 0
+ATOM    642    N CYS   270      68.670  78.340 100.850  0.62  1.09           N 0
+ATOM    624   CA PHE   269      67.200  76.870  99.640  0.00  0.00           C 0
+ATOM    652    O CYS   270      69.670  81.060 100.680  0.64  2.14           O 0
+ATOM    688  CD1 LEU   273      75.360  80.230 100.270  0.00  0.00           C 0
+ATOM    306    O GLU   246      68.870  82.950  93.430  0.44  1.07           O 0
+TER
+END

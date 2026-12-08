@@ -1,0 +1,5 @@
+=== Ro_LESION_162 matched MM/GBSA (protein_B_vs_AC, 20-100 ns) ===
+holo R31   = -110.08 kcal/mol
+apo         = -115.73 kcal/mol
+ddG = holo - apo = +5.65 kcal/mol
+NO RESTORE (ligand does not strengthen the interface)

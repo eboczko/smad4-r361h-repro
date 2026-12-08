@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    34:
+HEADER 0  - Pocket Score                      : -0.1397
+HEADER 1  - Drug Score                        : 0.0094
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 4.0222
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4993
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 1.2857
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 322.8866
+HEADER 10 - Pocket volume (convex hull)       : 17.0567
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.6000
+ATOM   3540   CB CYS   345      71.930  76.990  67.510  0.00  0.00           C 0
+ATOM   3506   CB PRO   342      74.330  74.910  71.380  0.00  0.00           C 0
+ATOM   3548   CD PRO   346      69.780  74.770  65.530  0.00  0.00           C 0
+ATOM   3538   CA CYS   345      72.280  75.920  66.480  0.00  0.00           C 0
+ATOM   3543   SG CYS   345      70.200  77.510  67.850  0.00  0.00           S 0
+ATOM   3741  OD1 ASP   360      66.620  72.460  72.450  0.00  0.00           O 0
+ATOM   3737   CB ASP   360      65.320  74.440  72.090  0.00  0.00           C 0
+ATOM   3740   CG ASP   360      65.500  73.060  72.480  0.00  0.00           C 0
+ATOM   3556   CG PRO   346      68.690  74.220  64.640  0.00  0.00           C 0
+ATOM   3579    O ILE   347      66.700  77.900  66.640  0.57  4.29           O 0
+ATOM   3742  OD2 ASP   360      64.440  72.460  72.760  0.84  9.64           O 0
+ATOM   3756  NE2 HSE   361      63.440  76.530  69.300  0.00  0.00           N 0
+ATOM   3754  CE1 HSE   361      64.290  77.480  68.840  0.00  0.00           C 0
+ATOM   3509   CG PRO   342      73.520  75.080  72.700  0.00  0.00           C 0
+ATOM   3501   CD PRO   342      73.140  76.540  72.660  0.00  0.00           C 0
+ATOM   3735   CA ASP   360      66.100  75.340  73.090  0.00  0.00           C 0
+ATOM   3732    O GLY   359      67.540  75.770  75.360  0.00  6.43           O 0
+ATOM   3744    O ASP   360      66.840  77.320  72.030  0.64  4.29           O 0
+TER
+END

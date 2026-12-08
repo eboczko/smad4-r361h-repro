@@ -1,0 +1,5 @@
+=== Ro_S2_200 matched MM/GBSA (protein_B_vs_AC, 100-200 ns) ===
+holo R31   = -107.65 kcal/mol
+apo         = -77.45 kcal/mol
+ddG = holo - apo = -30.20 kcal/mol
+RESTORE

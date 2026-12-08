@@ -1,0 +1,1585 @@
+[
+  {
+    "cluster": "cluster_001",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "160ns",
+      "180ns",
+      "200ns"
+    ],
+    "snapshot_count": 5,
+    "distinct_snapshot_seed_pairs": 18,
+    "poses": 329,
+    "best_score": -10.344,
+    "orientation_groups": 77,
+    "representative_contacts": [
+      "A:ARG:243",
+      "A:ASN:241",
+      "A:GLN:242",
+      "A:GLU:246",
+      "A:GLY:245",
+      "A:TYR:238",
+      "B:ASN:369",
+      "B:GLN:334",
+      "B:GLU:337",
+      "B:GLY:336",
+      "B:HIS:371",
+      "B:PHE:329",
+      "B:SER:368",
+      "B:VAL:333",
+      "B:VAL:370",
+      "C:ARG:243",
+      "C:ASN:276",
+      "C:ASN:278",
+      "C:GLN:242",
+      "C:GLU:246",
+      "C:GLY:245",
+      "C:SER:275",
+      "C:VAL:244",
+      "C:VAL:277"
+    ]
+  },
+  {
+    "cluster": "cluster_002",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "160ns",
+      "180ns",
+      "200ns"
+    ],
+    "snapshot_count": 5,
+    "distinct_snapshot_seed_pairs": 23,
+    "poses": 254,
+    "best_score": -9.179,
+    "orientation_groups": 49,
+    "representative_contacts": [
+      "B:HIS:530",
+      "B:LYS:340",
+      "B:PRO:318",
+      "B:TYR:322",
+      "C:ALA:250",
+      "C:ARG:268",
+      "C:ASP:262",
+      "C:CYS:270",
+      "C:GLN:252",
+      "C:GLU:246",
+      "C:HIS:249",
+      "C:LEU:274",
+      "C:PHE:231",
+      "C:PHE:248",
+      "C:PHE:269",
+      "C:PRO:263",
+      "C:SER:251",
+      "C:SER:266",
+      "C:THR:247"
+    ]
+  },
+  {
+    "cluster": "cluster_003",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "160ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 15,
+    "poses": 239,
+    "best_score": -9.135,
+    "orientation_groups": 35,
+    "representative_contacts": [
+      "A:ASN:265",
+      "A:GLU:246",
+      "A:GLY:245",
+      "A:LEU:273",
+      "A:LEU:274",
+      "A:PHE:248",
+      "A:PHE:269",
+      "A:PRO:263",
+      "A:SER:275",
+      "A:THR:247",
+      "C:ARG:243",
+      "C:ASN:401",
+      "C:GLU:397",
+      "C:HIS:249",
+      "C:HIS:399",
+      "C:PHE:231",
+      "C:SER:234",
+      "C:SER:236",
+      "C:THR:247",
+      "C:TYR:238"
+    ]
+  },
+  {
+    "cluster": "cluster_004",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "180ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 9,
+    "poses": 117,
+    "best_score": -8.701,
+    "orientation_groups": 43,
+    "representative_contacts": [
+      "B:ALA:421",
+      "B:ARG:420",
+      "B:ASP:415",
+      "B:ASP:494",
+      "B:CYS:443",
+      "B:GLN:442",
+      "B:GLN:446",
+      "B:ILE:482",
+      "B:LEU:484",
+      "B:LEU:495",
+      "B:LEU:498",
+      "B:SER:483",
+      "B:TYR:412",
+      "B:TYR:413"
+    ]
+  },
+  {
+    "cluster": "cluster_005",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "160ns",
+      "180ns",
+      "200ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 9,
+    "poses": 174,
+    "best_score": -8.509,
+    "orientation_groups": 41,
+    "representative_contacts": [
+      "A:ARG:368",
+      "A:ARG:373",
+      "A:GLN:316",
+      "A:GLN:365",
+      "A:GLU:397",
+      "A:HIS:399",
+      "A:THR:367",
+      "A:THR:371",
+      "A:THR:388",
+      "B:ARG:372",
+      "B:ASN:369",
+      "B:GLU:377",
+      "B:SER:368",
+      "B:VAL:370"
+    ]
+  },
+  {
+    "cluster": "cluster_006",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "200ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 4,
+    "best_score": -8.263,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "A:ARG:243",
+      "A:GLU:246",
+      "A:GLY:245",
+      "A:VAL:244",
+      "B:GLN:334",
+      "B:GLU:337",
+      "B:GLY:336",
+      "B:THR:338",
+      "C:ARG:243",
+      "C:GLU:246",
+      "C:GLY:245",
+      "C:SER:275",
+      "C:THR:247"
+    ]
+  },
+  {
+    "cluster": "cluster_007",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "120ns",
+      "180ns"
+    ],
+    "snapshot_count": 2,
+    "distinct_snapshot_seed_pairs": 6,
+    "poses": 39,
+    "best_score": -7.978,
+    "orientation_groups": 14,
+    "representative_contacts": [
+      "B:ALA:479",
+      "B:ALA:481",
+      "B:ARG:416",
+      "B:ARG:445",
+      "B:GLN:446",
+      "B:GLN:449",
+      "B:GLN:450",
+      "B:ILE:482",
+      "B:LEU:495",
+      "B:PRO:480",
+      "B:TYR:413"
+    ]
+  },
+  {
+    "cluster": "cluster_008",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "160ns",
+      "180ns",
+      "200ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 9,
+    "poses": 143,
+    "best_score": -7.854,
+    "orientation_groups": 39,
+    "representative_contacts": [
+      "A:ASP:262",
+      "A:PRO:263",
+      "C:ALA:230",
+      "C:ASN:345",
+      "C:ASN:401",
+      "C:GLN:405",
+      "C:GLY:300",
+      "C:GLY:301",
+      "C:GLY:402",
+      "C:PHE:231",
+      "C:PRO:403",
+      "C:SER:251",
+      "C:TRP:232",
+      "C:TYR:298",
+      "C:VAL:303"
+    ]
+  },
+  {
+    "cluster": "cluster_009",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "200ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 60,
+    "best_score": -7.785,
+    "orientation_groups": 21,
+    "representative_contacts": [
+      "A:ARG:279",
+      "A:ARG:288",
+      "A:ASN:276",
+      "A:GLU:284",
+      "C:ARG:368",
+      "C:ARG:373",
+      "C:GLN:316",
+      "C:GLN:365",
+      "C:GLU:397",
+      "C:ILE:372",
+      "C:MET:369",
+      "C:PRO:318",
+      "C:THR:371",
+      "C:THR:388",
+      "C:TRP:380",
+      "C:VAL:389"
+    ]
+  },
+  {
+    "cluster": "cluster_010",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "180ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 22,
+    "best_score": -7.372,
+    "orientation_groups": 10,
+    "representative_contacts": [
+      "C:ASN:345",
+      "C:GLY:300",
+      "C:GLY:301",
+      "C:GLY:402",
+      "C:LEU:400",
+      "C:PHE:343",
+      "C:PHE:348",
+      "C:PRO:403",
+      "C:TRP:232",
+      "C:TRP:406",
+      "C:TYR:298",
+      "C:VAL:303"
+    ]
+  },
+  {
+    "cluster": "cluster_011",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "120ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 55,
+    "best_score": -7.272,
+    "orientation_groups": 20,
+    "representative_contacts": [
+      "B:ALA:488",
+      "B:ALA:546",
+      "B:GLY:489",
+      "C:ARG:288",
+      "C:ARG:292",
+      "C:ASP:310",
+      "C:GLY:291",
+      "C:HIS:289",
+      "C:ILE:290",
+      "C:PHE:260",
+      "C:SER:309",
+      "C:SER:311"
+    ]
+  },
+  {
+    "cluster": "cluster_012",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "140ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 57,
+    "best_score": -7.213,
+    "orientation_groups": 19,
+    "representative_contacts": [
+      "B:ALA:418",
+      "B:ALA:421",
+      "B:ALA:425",
+      "B:ARG:416",
+      "B:ARG:420",
+      "B:ASP:424",
+      "B:ASP:512",
+      "B:GLY:419",
+      "B:GLY:510",
+      "B:HIS:427",
+      "B:LEU:414",
+      "B:LYS:428",
+      "B:PRO:511",
+      "B:SER:411",
+      "B:TRP:509",
+      "B:TYR:513",
+      "B:VAL:426"
+    ]
+  },
+  {
+    "cluster": "cluster_013",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "180ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 3,
+    "best_score": -7.157,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "B:ALA:481",
+      "B:ARG:416",
+      "B:ARG:445",
+      "B:ASP:415",
+      "B:ASP:439",
+      "B:CYS:443",
+      "B:GLN:442",
+      "B:GLN:446",
+      "B:GLN:449",
+      "B:GLU:417",
+      "B:ILE:482",
+      "B:LEU:498",
+      "B:TYR:412",
+      "B:TYR:413"
+    ]
+  },
+  {
+    "cluster": "cluster_014",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "200ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 1,
+    "poses": 1,
+    "best_score": -7.016,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "A:GLU:246",
+      "A:HIS:249",
+      "A:THR:247",
+      "B:GLU:337",
+      "B:LYS:340",
+      "B:THR:338",
+      "C:ARG:243",
+      "C:GLU:246",
+      "C:HIS:249",
+      "C:PRO:263",
+      "C:THR:247"
+    ]
+  },
+  {
+    "cluster": "cluster_015",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "160ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 1,
+    "poses": 1,
+    "best_score": -7.005,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "A:ALA:329",
+      "A:ASN:321",
+      "A:CYS:332",
+      "A:GLN:316",
+      "A:GLN:387",
+      "A:PRO:318",
+      "A:PRO:328",
+      "A:SER:317",
+      "A:THR:330",
+      "A:THR:388",
+      "A:TRP:380",
+      "A:VAL:315",
+      "A:VAL:331"
+    ]
+  },
+  {
+    "cluster": "cluster_016",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "160ns",
+      "180ns"
+    ],
+    "snapshot_count": 2,
+    "distinct_snapshot_seed_pairs": 5,
+    "poses": 12,
+    "best_score": -6.917,
+    "orientation_groups": 7,
+    "representative_contacts": [
+      "A:ARG:243",
+      "A:ASN:241",
+      "A:ASN:278",
+      "A:GLN:242",
+      "B:ASP:332",
+      "B:GLN:334",
+      "B:HIS:371",
+      "B:PHE:329",
+      "B:VAL:333",
+      "C:ARG:243",
+      "C:ASN:276",
+      "C:ASN:278",
+      "C:GLN:242",
+      "C:VAL:244",
+      "C:VAL:277"
+    ]
+  },
+  {
+    "cluster": "cluster_017",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "180ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 1,
+    "poses": 1,
+    "best_score": -6.293,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "B:ASP:332",
+      "B:VAL:333",
+      "C:ASN:241",
+      "C:ASN:278",
+      "C:ASN:280",
+      "C:GLN:242",
+      "C:GLU:239",
+      "C:LEU:240",
+      "C:SER:391",
+      "C:VAL:283"
+    ]
+  },
+  {
+    "cluster": "cluster_018",
+    "ligand": "GO_6983_p001",
+    "snapshots": [
+      "120ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 3,
+    "best_score": -6.02,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "B:ALA:454",
+      "B:ALA:456",
+      "B:ALA:457",
+      "B:ALA:546",
+      "B:GLN:450",
+      "B:GLN:455",
+      "B:GLY:489",
+      "B:ILE:490",
+      "B:ILE:545",
+      "B:MET:543",
+      "B:SER:483",
+      "B:SER:485",
+      "B:THR:453"
+    ]
+  },
+  {
+    "cluster": "cluster_019",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "160ns",
+      "180ns",
+      "200ns"
+    ],
+    "snapshot_count": 5,
+    "distinct_snapshot_seed_pairs": 21,
+    "poses": 365,
+    "best_score": -9.625,
+    "orientation_groups": 80,
+    "representative_contacts": [
+      "A:ARG:243",
+      "A:ASN:241",
+      "A:ASN:276",
+      "A:ASN:278",
+      "A:GLN:242",
+      "A:GLU:246",
+      "A:VAL:277",
+      "B:ASP:332",
+      "B:GLN:334",
+      "B:GLU:337",
+      "B:GLY:336",
+      "B:HIS:371",
+      "B:THR:338",
+      "B:VAL:333",
+      "C:ARG:243",
+      "C:ASN:241",
+      "C:ASN:276",
+      "C:ASN:278",
+      "C:GLN:242",
+      "C:GLU:246",
+      "C:GLY:245",
+      "C:TYR:238"
+    ]
+  },
+  {
+    "cluster": "cluster_020",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "160ns",
+      "180ns",
+      "200ns"
+    ],
+    "snapshot_count": 5,
+    "distinct_snapshot_seed_pairs": 21,
+    "poses": 238,
+    "best_score": -9.406,
+    "orientation_groups": 49,
+    "representative_contacts": [
+      "B:HIS:528",
+      "B:LYS:340",
+      "B:THR:338",
+      "B:TYR:322",
+      "C:ARG:268",
+      "C:ASN:265",
+      "C:ASP:262",
+      "C:CYS:270",
+      "C:GLU:246",
+      "C:HIS:249",
+      "C:LEU:273",
+      "C:LEU:274",
+      "C:PHE:231",
+      "C:PHE:248",
+      "C:PHE:269",
+      "C:PRO:263",
+      "C:SER:264",
+      "C:SER:275",
+      "C:THR:247"
+    ]
+  },
+  {
+    "cluster": "cluster_021",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "160ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 12,
+    "poses": 140,
+    "best_score": -9.405,
+    "orientation_groups": 34,
+    "representative_contacts": [
+      "A:ASN:265",
+      "A:GLU:246",
+      "A:GLY:245",
+      "A:LEU:273",
+      "A:LEU:274",
+      "A:PHE:248",
+      "A:PHE:269",
+      "A:PRO:263",
+      "A:SER:264",
+      "C:ASN:401",
+      "C:HIS:249",
+      "C:HIS:399",
+      "C:LEU:404",
+      "C:PHE:231",
+      "C:SER:234",
+      "C:THR:247"
+    ]
+  },
+  {
+    "cluster": "cluster_022",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "160ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 9,
+    "poses": 121,
+    "best_score": -8.704,
+    "orientation_groups": 38,
+    "representative_contacts": [
+      "B:ALA:481",
+      "B:ARG:416",
+      "B:ASP:415",
+      "B:ASP:494",
+      "B:CYS:443",
+      "B:GLN:442",
+      "B:GLN:446",
+      "B:GLN:449",
+      "B:GLN:450",
+      "B:ILE:482",
+      "B:LEU:484",
+      "B:LEU:495",
+      "B:LEU:498",
+      "B:PRO:480",
+      "B:TYR:412",
+      "B:TYR:413"
+    ]
+  },
+  {
+    "cluster": "cluster_023",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "160ns",
+      "180ns",
+      "200ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 9,
+    "poses": 172,
+    "best_score": -8.62,
+    "orientation_groups": 40,
+    "representative_contacts": [
+      "A:ARG:368",
+      "A:ARG:373",
+      "A:GLN:316",
+      "A:GLN:365",
+      "A:GLU:397",
+      "A:HIS:399",
+      "A:MET:369",
+      "A:PRO:318",
+      "A:THR:367",
+      "A:THR:371",
+      "A:THR:390",
+      "B:ARG:372",
+      "B:ASN:369",
+      "B:GLU:377",
+      "B:SER:368",
+      "B:VAL:370"
+    ]
+  },
+  {
+    "cluster": "cluster_024",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "200ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 5,
+    "best_score": -8.363,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "A:ARG:243",
+      "A:GLU:246",
+      "A:GLY:245",
+      "A:VAL:244",
+      "B:GLN:334",
+      "B:GLU:337",
+      "B:GLY:336",
+      "B:HIS:528",
+      "B:THR:338",
+      "B:VAL:333",
+      "C:ARG:243",
+      "C:GLU:246",
+      "C:GLY:245",
+      "C:THR:247"
+    ]
+  },
+  {
+    "cluster": "cluster_025",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "120ns",
+      "180ns",
+      "200ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 9,
+    "poses": 176,
+    "best_score": -8.15,
+    "orientation_groups": 54,
+    "representative_contacts": [
+      "B:ALA:488",
+      "B:ALA:546",
+      "B:ILE:545",
+      "B:LEU:540",
+      "B:PRO:544",
+      "B:VAL:492",
+      "C:ARG:287",
+      "C:ARG:288",
+      "C:ASP:310",
+      "C:GLY:259",
+      "C:GLY:291",
+      "C:HIS:289",
+      "C:ILE:290",
+      "C:PHE:260",
+      "C:SER:309"
+    ]
+  },
+  {
+    "cluster": "cluster_026",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "140ns",
+      "180ns"
+    ],
+    "snapshot_count": 2,
+    "distinct_snapshot_seed_pairs": 6,
+    "poses": 117,
+    "best_score": -8.074,
+    "orientation_groups": 40,
+    "representative_contacts": [
+      "C:ASN:345",
+      "C:ASN:401",
+      "C:GLN:405",
+      "C:GLY:300",
+      "C:GLY:301",
+      "C:GLY:402",
+      "C:LEU:400",
+      "C:LYS:409",
+      "C:PHE:343",
+      "C:PHE:348",
+      "C:PRO:403",
+      "C:TRP:232",
+      "C:TRP:406",
+      "C:TYR:298",
+      "C:VAL:303"
+    ]
+  },
+  {
+    "cluster": "cluster_027",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "160ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 6,
+    "poses": 11,
+    "best_score": -8.062,
+    "orientation_groups": 4,
+    "representative_contacts": [
+      "A:ARG:268",
+      "A:ASN:265",
+      "A:CYS:270",
+      "A:GLU:246",
+      "A:GLY:245",
+      "A:HIS:249",
+      "A:LEU:273",
+      "A:LEU:274",
+      "A:PHE:231",
+      "A:PHE:248",
+      "A:PHE:269",
+      "A:PRO:263",
+      "A:SER:264",
+      "A:THR:247",
+      "C:HIS:249",
+      "C:PHE:231",
+      "C:THR:247"
+    ]
+  },
+  {
+    "cluster": "cluster_028",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "200ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 54,
+    "best_score": -7.665,
+    "orientation_groups": 19,
+    "representative_contacts": [
+      "A:ARG:279",
+      "A:ARG:288",
+      "A:ASN:276",
+      "A:GLU:284",
+      "C:ARG:368",
+      "C:ARG:373",
+      "C:GLN:316",
+      "C:GLN:365",
+      "C:GLU:397",
+      "C:ILE:372",
+      "C:MET:369",
+      "C:PRO:318",
+      "C:THR:371",
+      "C:TRP:380",
+      "C:VAL:389"
+    ]
+  },
+  {
+    "cluster": "cluster_029",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "160ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 7,
+    "poses": 37,
+    "best_score": -7.552,
+    "orientation_groups": 15,
+    "representative_contacts": [
+      "B:ALA:481",
+      "B:ARG:416",
+      "B:ASP:415",
+      "B:GLN:446",
+      "B:GLN:449",
+      "B:GLU:417",
+      "B:ILE:482",
+      "B:LEU:498",
+      "B:TYR:412",
+      "B:TYR:413"
+    ]
+  },
+  {
+    "cluster": "cluster_030",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "200ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 5,
+    "best_score": -7.548,
+    "orientation_groups": 4,
+    "representative_contacts": [
+      "A:VAL:277",
+      "C:ALA:329",
+      "C:ARG:373",
+      "C:GLN:316",
+      "C:GLN:387",
+      "C:GLY:381",
+      "C:PRO:318",
+      "C:PRO:328",
+      "C:SER:317",
+      "C:THR:388",
+      "C:THR:390",
+      "C:TRP:380",
+      "C:VAL:389"
+    ]
+  },
+  {
+    "cluster": "cluster_031",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "160ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 2,
+    "poses": 2,
+    "best_score": -7.1,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "A:ALA:329",
+      "A:ARG:368",
+      "A:ASN:321",
+      "A:CYS:332",
+      "A:GLN:316",
+      "A:GLN:387",
+      "A:MET:369",
+      "A:PRO:318",
+      "A:PRO:328",
+      "A:SER:317",
+      "A:THR:388",
+      "A:TRP:380",
+      "A:VAL:315",
+      "A:VAL:331",
+      "A:VAL:389"
+    ]
+  },
+  {
+    "cluster": "cluster_032",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "200ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 1,
+    "poses": 1,
+    "best_score": -6.788,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "B:ALA:546",
+      "B:HIS:541",
+      "B:LEU:540",
+      "B:MET:543",
+      "B:PRO:544",
+      "C:ARG:288",
+      "C:ARG:292",
+      "C:ASP:310",
+      "C:GLY:291",
+      "C:LEU:308",
+      "C:PHE:260"
+    ]
+  },
+  {
+    "cluster": "cluster_033",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "160ns",
+      "180ns"
+    ],
+    "snapshot_count": 2,
+    "distinct_snapshot_seed_pairs": 6,
+    "poses": 8,
+    "best_score": -6.756,
+    "orientation_groups": 4,
+    "representative_contacts": [
+      "A:GLN:242",
+      "B:ASP:332",
+      "B:GLN:334",
+      "B:GLU:330",
+      "B:HIS:371",
+      "B:ILE:376",
+      "B:MET:331",
+      "B:THR:373",
+      "B:VAL:333",
+      "C:ASN:276",
+      "C:ASN:278",
+      "C:GLN:242"
+    ]
+  },
+  {
+    "cluster": "cluster_034",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "120ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 3,
+    "best_score": -6.649,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "B:ALA:454",
+      "B:ALA:456",
+      "B:ALA:457",
+      "B:ALA:546",
+      "B:GLN:450",
+      "B:GLN:455",
+      "B:GLY:489",
+      "B:ILE:490",
+      "B:ILE:545",
+      "B:MET:543",
+      "B:SER:483",
+      "B:SER:485",
+      "B:THR:453"
+    ]
+  },
+  {
+    "cluster": "cluster_035",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "180ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 1,
+    "poses": 1,
+    "best_score": -6.421,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "B:ASP:332",
+      "B:LYS:519",
+      "B:VAL:333",
+      "C:ARG:279",
+      "C:ASN:241",
+      "C:ASN:278",
+      "C:ASN:280",
+      "C:GLN:242",
+      "C:GLU:239",
+      "C:LEU:240",
+      "C:VAL:283"
+    ]
+  },
+  {
+    "cluster": "cluster_036",
+    "ligand": "GO_6983_p002",
+    "snapshots": [
+      "160ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 1,
+    "poses": 1,
+    "best_score": -6.357,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "B:ALA:418",
+      "B:ALA:421",
+      "B:ALA:425",
+      "B:ARG:416",
+      "B:ARG:420",
+      "B:ASP:415",
+      "B:ASP:424",
+      "B:GLU:417",
+      "B:GLY:419",
+      "B:GLY:423",
+      "B:GLY:510",
+      "B:HIS:427",
+      "B:LEU:414",
+      "B:PRO:511",
+      "B:TRP:509",
+      "B:VAL:426"
+    ]
+  },
+  {
+    "cluster": "cluster_037",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "160ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 10,
+    "poses": 87,
+    "best_score": -9.834,
+    "orientation_groups": 24,
+    "representative_contacts": [
+      "A:ASN:265",
+      "A:GLU:246",
+      "A:GLY:245",
+      "A:HIS:249",
+      "A:LEU:273",
+      "A:LEU:274",
+      "A:PHE:248",
+      "A:PHE:269",
+      "A:PRO:263",
+      "A:SER:275",
+      "A:THR:247",
+      "C:ARG:243",
+      "C:ASN:401",
+      "C:GLU:397",
+      "C:HIS:249",
+      "C:HIS:399",
+      "C:PHE:231",
+      "C:SER:234",
+      "C:SER:236",
+      "C:THR:247",
+      "C:TYR:238"
+    ]
+  },
+  {
+    "cluster": "cluster_038",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "160ns",
+      "180ns",
+      "200ns"
+    ],
+    "snapshot_count": 5,
+    "distinct_snapshot_seed_pairs": 21,
+    "poses": 266,
+    "best_score": -9.641,
+    "orientation_groups": 63,
+    "representative_contacts": [
+      "B:HIS:530",
+      "B:LYS:340",
+      "B:PRO:318",
+      "B:SER:325",
+      "B:THR:338",
+      "B:TYR:322",
+      "C:ASN:265",
+      "C:CYS:270",
+      "C:GLU:246",
+      "C:GLY:245",
+      "C:HIS:249",
+      "C:LEU:273",
+      "C:LEU:274",
+      "C:PHE:248",
+      "C:PHE:269",
+      "C:PRO:263",
+      "C:SER:266",
+      "C:THR:247"
+    ]
+  },
+  {
+    "cluster": "cluster_039",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "120ns",
+      "140ns",
+      "180ns",
+      "200ns"
+    ],
+    "snapshot_count": 4,
+    "distinct_snapshot_seed_pairs": 15,
+    "poses": 270,
+    "best_score": -9.511,
+    "orientation_groups": 59,
+    "representative_contacts": [
+      "A:ARG:243",
+      "A:ASN:241",
+      "A:ASN:278",
+      "A:GLN:242",
+      "B:ASP:332",
+      "B:GLN:334",
+      "B:HIS:371",
+      "B:VAL:333",
+      "C:ARG:243",
+      "C:ASN:241",
+      "C:ASN:276",
+      "C:ASN:278",
+      "C:GLN:242"
+    ]
+  },
+  {
+    "cluster": "cluster_040",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "120ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 1,
+    "poses": 1,
+    "best_score": -9.149,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "A:ARG:243",
+      "A:GLU:246",
+      "A:GLY:245",
+      "A:VAL:244",
+      "B:ASP:332",
+      "B:GLN:334",
+      "B:GLU:337",
+      "B:GLY:336",
+      "B:PHE:329",
+      "B:VAL:333",
+      "C:ARG:243",
+      "C:GLU:246",
+      "C:GLY:245",
+      "C:SER:275",
+      "C:VAL:244",
+      "C:VAL:277"
+    ]
+  },
+  {
+    "cluster": "cluster_041",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "180ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 41,
+    "best_score": -8.542,
+    "orientation_groups": 8,
+    "representative_contacts": [
+      "A:CYS:421",
+      "A:SEP:423",
+      "A:SEP:425",
+      "A:SER:422",
+      "A:VAL:424",
+      "B:ALA:406",
+      "B:ARG:515",
+      "B:ASP:512",
+      "B:GLY:508",
+      "B:HIS:405",
+      "B:LYS:428",
+      "B:LYS:507",
+      "B:PHE:408",
+      "B:PRO:514",
+      "B:TYR:513",
+      "B:VAL:506"
+    ]
+  },
+  {
+    "cluster": "cluster_042",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "140ns",
+      "160ns",
+      "180ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 9,
+    "poses": 158,
+    "best_score": -8.536,
+    "orientation_groups": 43,
+    "representative_contacts": [
+      "B:ALA:418",
+      "B:ALA:481",
+      "B:ARG:416",
+      "B:ARG:445",
+      "B:ARG:497",
+      "B:ASP:415",
+      "B:CYS:443",
+      "B:GLN:442",
+      "B:GLN:446",
+      "B:GLN:449",
+      "B:GLU:417",
+      "B:ILE:482",
+      "B:LEU:484",
+      "B:LEU:498",
+      "B:PRO:480",
+      "B:TYR:412",
+      "B:TYR:413"
+    ]
+  },
+  {
+    "cluster": "cluster_043",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "160ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 45,
+    "best_score": -8.316,
+    "orientation_groups": 16,
+    "representative_contacts": [
+      "C:ALA:329",
+      "C:ALA:382",
+      "C:ASN:321",
+      "C:CYS:332",
+      "C:GLN:316",
+      "C:GLU:383",
+      "C:GLY:379",
+      "C:GLY:381",
+      "C:PHE:314",
+      "C:PRO:318",
+      "C:PRO:328",
+      "C:SER:317",
+      "C:THR:330",
+      "C:TRP:380",
+      "C:TYR:384",
+      "C:VAL:315",
+      "C:VAL:331"
+    ]
+  },
+  {
+    "cluster": "cluster_044",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "120ns",
+      "180ns",
+      "200ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 9,
+    "poses": 178,
+    "best_score": -8.212,
+    "orientation_groups": 50,
+    "representative_contacts": [
+      "B:ALA:546",
+      "B:ILE:545",
+      "B:LEU:540",
+      "B:PRO:544",
+      "B:VAL:492",
+      "C:ARG:287",
+      "C:ARG:288",
+      "C:ASP:310",
+      "C:GLY:259",
+      "C:GLY:291",
+      "C:HIS:289",
+      "C:ILE:290",
+      "C:PHE:260",
+      "C:SER:309",
+      "C:SER:311"
+    ]
+  },
+  {
+    "cluster": "cluster_045",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "120ns",
+      "160ns",
+      "200ns"
+    ],
+    "snapshot_count": 3,
+    "distinct_snapshot_seed_pairs": 9,
+    "poses": 147,
+    "best_score": -8.062,
+    "orientation_groups": 51,
+    "representative_contacts": [
+      "A:ARG:368",
+      "A:ARG:373",
+      "A:GLN:316",
+      "A:GLN:365",
+      "A:GLU:397",
+      "A:THR:367",
+      "A:THR:371",
+      "A:TYR:364",
+      "B:ARG:372",
+      "B:ARG:380",
+      "B:ASN:369",
+      "B:GLU:377",
+      "B:GLY:365",
+      "B:SER:368",
+      "B:VAL:370"
+    ]
+  },
+  {
+    "cluster": "cluster_046",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "200ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 39,
+    "best_score": -8.014,
+    "orientation_groups": 12,
+    "representative_contacts": [
+      "B:ARG:496",
+      "B:ARG:497",
+      "B:ARG:502",
+      "B:ASP:424",
+      "B:GLN:410",
+      "B:GLN:516",
+      "B:GLU:526",
+      "B:GLY:423",
+      "B:ILE:500",
+      "B:ILE:518",
+      "B:LYS:519",
+      "B:SER:517",
+      "B:TYR:412",
+      "C:ARG:279",
+      "C:ASN:276",
+      "C:GLU:284",
+      "C:SER:275",
+      "C:VAL:277"
+    ]
+  },
+  {
+    "cluster": "cluster_047",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "180ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 12,
+    "best_score": -7.873,
+    "orientation_groups": 4,
+    "representative_contacts": [
+      "A:ARG:420",
+      "A:CYS:421",
+      "A:SEP:423",
+      "A:SER:422",
+      "B:ALA:406",
+      "B:ASP:404",
+      "B:HIS:405",
+      "B:LYS:507",
+      "B:PHE:408",
+      "B:PRO:431",
+      "B:TYR:430",
+      "B:VAL:506"
+    ]
+  },
+  {
+    "cluster": "cluster_048",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "120ns",
+      "160ns"
+    ],
+    "snapshot_count": 2,
+    "distinct_snapshot_seed_pairs": 6,
+    "poses": 9,
+    "best_score": -7.568,
+    "orientation_groups": 2,
+    "representative_contacts": [
+      "A:ALA:329",
+      "A:ARG:368",
+      "A:ASN:321",
+      "A:GLN:316",
+      "A:GLN:322",
+      "A:GLN:387",
+      "A:MET:369",
+      "A:PRO:318",
+      "A:PRO:328",
+      "A:SER:317",
+      "A:THR:388",
+      "A:TRP:380",
+      "A:VAL:315",
+      "A:VAL:331",
+      "A:VAL:389"
+    ]
+  },
+  {
+    "cluster": "cluster_049",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "140ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 60,
+    "best_score": -7.548,
+    "orientation_groups": 19,
+    "representative_contacts": [
+      "A:ARG:279",
+      "A:ASN:276",
+      "A:ASN:278",
+      "A:GLU:284",
+      "A:VAL:277",
+      "C:ARG:368",
+      "C:ARG:373",
+      "C:GLN:316",
+      "C:GLN:365",
+      "C:GLU:397",
+      "C:ILE:372",
+      "C:MET:369",
+      "C:PRO:318",
+      "C:SER:317",
+      "C:THR:371"
+    ]
+  },
+  {
+    "cluster": "cluster_050",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "200ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 2,
+    "poses": 3,
+    "best_score": -7.445,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "B:ALA:421",
+      "B:ARG:420",
+      "B:ARG:497",
+      "B:ASP:415",
+      "B:ASP:424",
+      "B:ASP:494",
+      "B:GLN:446",
+      "B:GLN:450",
+      "B:GLY:423",
+      "B:ILE:482",
+      "B:LEU:484",
+      "B:LEU:495",
+      "B:PRO:422",
+      "B:TYR:412"
+    ]
+  },
+  {
+    "cluster": "cluster_051",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "120ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 2,
+    "poses": 5,
+    "best_score": -7.362,
+    "orientation_groups": 2,
+    "representative_contacts": [
+      "A:ARG:368",
+      "A:ARG:373",
+      "A:ASN:319",
+      "A:GLN:316",
+      "A:GLU:397",
+      "A:ILE:342",
+      "A:ILE:372",
+      "A:MET:369",
+      "A:PHE:343",
+      "A:PRO:318",
+      "A:SER:317",
+      "A:THR:371",
+      "A:THR:388",
+      "A:VAL:389"
+    ]
+  },
+  {
+    "cluster": "cluster_052",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "180ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 3,
+    "poses": 9,
+    "best_score": -7.021,
+    "orientation_groups": 2,
+    "representative_contacts": [
+      "A:ASN:278",
+      "A:GLN:242",
+      "C:ASN:241",
+      "C:ASN:278",
+      "C:ASN:280",
+      "C:GLN:242",
+      "C:GLU:239",
+      "C:LEU:240",
+      "C:VAL:283"
+    ]
+  },
+  {
+    "cluster": "cluster_053",
+    "ligand": "RO_31_8220_p001",
+    "snapshots": [
+      "160ns"
+    ],
+    "snapshot_count": 1,
+    "distinct_snapshot_seed_pairs": 1,
+    "poses": 1,
+    "best_score": -6.828,
+    "orientation_groups": 1,
+    "representative_contacts": [
+      "C:ASN:321",
+      "C:ASN:339",
+      "C:CYS:320",
+      "C:CYS:332",
+      "C:CYS:338",
+      "C:LEU:340",
+      "C:LYS:333",
+      "C:PRO:335",
+      "C:TRP:326",
+      "C:TYR:324",
+      "C:VAL:331"
+    ]
+  }
+]

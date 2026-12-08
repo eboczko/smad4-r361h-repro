@@ -1,0 +1,5 @@
+=== BIL_110_120 matched MM/GBSA (protein_B_vs_AC, 110-120 ns) ===
+holo BIL   = -93.70 kcal/mol
+apo         = -86.79 kcal/mol
+ddG = holo - apo = -6.91 kcal/mol
+RESTORE

@@ -1,0 +1,5 @@
+=== SOR_100_110 matched MM/GBSA (protein_B_vs_AC, 100-110 ns) ===
+holo SOR   = -106.76 kcal/mol
+apo         = -73.56 kcal/mol
+ddG = holo - apo = -33.20 kcal/mol
+RESTORE

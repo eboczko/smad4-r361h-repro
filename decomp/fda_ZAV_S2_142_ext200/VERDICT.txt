@@ -1,0 +1,5 @@
+=== ZAV_S2_142_ext200 matched MM/GBSA (protein_B_vs_AC, 100-200 ns) ===
+holo ZAV   = -104.63 kcal/mol
+apo         = -77.45 kcal/mol
+ddG = holo - apo = -27.18 kcal/mol
+RESTORE

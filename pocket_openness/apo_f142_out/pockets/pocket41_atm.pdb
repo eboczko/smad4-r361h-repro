@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    41:
+HEADER 0  - Pocket Score                      : -0.2604
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.0078
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4610
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 33.7143
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 2.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 247.3053
+HEADER 10 - Pocket volume (convex hull)       : 9.8619
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1765
+ATOM   5306  NE2 GLN   461     108.130 100.780  78.800  0.00  0.00           N 0
+ATOM   5258   CB ALA   457     101.870 104.330  75.640  0.00  0.00           C 0
+ATOM   5305  OE1 GLN   461     108.690 102.780  77.940  0.04  6.43           O 0
+ATOM   6588  OT2 ALA   546     103.500  98.350  75.700  0.62  9.64           O 0
+ATOM   5320    O ALA   462     102.900 104.530  80.710  0.57  9.64           O 0
+ATOM   5296   CA GLN   461     107.180 103.730  81.010  0.00  0.00           C 0
+ATOM   5323   CA ALA   463     100.840 103.250  81.950  0.00  0.00           C 0
+ATOM   5325   CB ALA   463     100.490 101.970  82.720  0.00  0.00           C 0
+ATOM   5627   CB ALA   488      97.710 102.500  77.770  0.00  0.00           C 0
+ATOM   6587  OT1 ALA   546     101.700  98.840  74.580  0.80  4.29           O 0
+ATOM   5273    O ALA   458     104.840 106.600  78.530  0.48  5.36           O 0
+ATOM   5310    O GLN   461     105.660 102.950  82.650  0.00  0.00           O 0
+ATOM   5309    C GLN   461     106.020 103.900  81.950  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,5 @@
+=== ens3_150_prelim matched MM/GBSA (protein_B_vs_AC, 5-20 ns) ===
+holo R31   = -72.50 kcal/mol
+apo         = -116.95 kcal/mol
+ddG = holo - apo = +44.45 kcal/mol
+NO RESTORE (ligand does not strengthen the interface)

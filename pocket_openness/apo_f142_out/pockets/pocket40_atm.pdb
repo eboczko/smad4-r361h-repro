@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    40:
+HEADER 0  - Pocket Score                      : -0.2427
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.2007
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5209
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : -12.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 278.2202
+HEADER 10 - Pocket volume (convex hull)       : 5.2816
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   5998   CG PRO   511      69.300 110.510  66.170  0.00  0.00           C 0
+ATOM   6012  OD2 ASP   512      66.230 110.240  63.430  0.58  9.64           O 0
+ATOM   4629  NH1 ARG   416      73.860 108.190  58.500  0.26  5.47           N 0
+ATOM   4610  OD2 ASP   415      71.760 105.240  58.440  0.00  0.00           O 0
+ATOM   4761    O VAL   426      67.640 103.830  63.940  0.27  9.64           O 0
+ATOM   5990   CD PRO   511      68.700 109.330  66.910  0.00  0.00           C 0
+ATOM   4740   CB ALA   425      73.040 104.400  63.550  0.00  0.00           C 0
+ATOM   4771  CE1 HIS   427      70.210 102.740  60.690  0.00  0.00           C 0
+ATOM   4738   CA ALA   425      72.730 104.290  65.000  0.00  0.00           C 0
+ATOM   4769  ND1 HIS   427      68.940 102.500  60.770  0.78  9.84           N 0
+ATOM   4609  OD1 ASP   415      73.690 105.490  59.400  0.24  5.36           O 0
+ATOM   4746    N VAL   426      70.270 103.720  65.180  0.57  4.37           N 0
+ATOM   4735    O ASP   424      74.570 105.820  66.340  0.00  0.00           O 0
+TER
+END

@@ -1,0 +1,90 @@
+                     :-) GROMACS - gmx trjconv, 2025.4 (-:
+
+Executable:   /usr/local/gromacs2025.4/bin/gmx
+Data prefix:  /usr/local/gromacs2025.4
+Working dir:  /home/rad/Desktop/eboczko/pocket_analysis_20261109
+Command line:
+  gmx trjconv -s /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300/07_ligand_md/GO_6983_alternatives/cluster_003_S2_142ns_build_20261021_121405/apo/prep/md_100ns.tpr -f /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300/07_ligand_md/GO_6983_alternatives/cluster_003_S2_142ns_build_20261021_121405/apo/prep/md_100ns.xtc -dump 0 -pbc whole -o apo_ref.pdb
+
+Will write pdb: Protein data bank file
+Reading file /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300/07_ligand_md/GO_6983_alternatives/cluster_003_S2_142ns_build_20261021_121405/apo/prep/md_100ns.tpr, VERSION 2025.4 (single precision)
+Reading file /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300/07_ligand_md/GO_6983_alternatives/cluster_003_S2_142ns_build_20261021_121405/apo/prep/md_100ns.tpr, VERSION 2025.4 (single precision)
+Group     0 (         System) has 186961 elements
+Group     1 (        Protein) has  9618 elements
+Group     2 (      Protein-H) has  4870 elements
+Group     3 (        C-alpha) has   623 elements
+Group     4 (       Backbone) has  1869 elements
+Group     5 (      MainChain) has  2491 elements
+Group     6 (   MainChain+Cb) has  3066 elements
+Group     7 (    MainChain+H) has  3087 elements
+Group     8 (      SideChain) has  6531 elements
+Group     9 (    SideChain-H) has  2379 elements
+Group    10 (    Prot-Masses) has  9618 elements
+Group    11 (    non-Protein) has 177343 elements
+Group    12 (          Other) has    58 elements
+Group    13 (            SP2) has    58 elements
+Group    14 (             NA) has   179 elements
+Group    15 (             CL) has   172 elements
+Group    16 (          Water) has 176934 elements
+Group    17 (            SOL) has 176934 elements
+Group    18 (      non-Water) has 10027 elements
+Group    19 (            Ion) has   351 elements
+Group    20 ( Water_and_ions) has 177285 elements
+Select a group: Reading frame       0 time    0.000   
+Precision of /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300/07_ligand_md/GO_6983_alternatives/cluster_003_S2_142ns_build_20261021_121405/apo/prep/md_100ns.xtc is 0.001 (nm)
+Reading frame       1 time   10.000   
+Dumping frame at t= 0 ps
+ ->  frame      0 time    0.000      
+Last written: frame      0 time    0.000
+
+
+GROMACS reminds you: "Don't Grumble, Give a Whistle !" (Monty Python)
+
+Note that major changes are planned in future for trjconv, to improve usability and utility.
+Select group for output
+Selected 1: 'Protein'
+                     :-) GROMACS - gmx trjconv, 2025.4 (-:
+
+Executable:   /usr/local/gromacs2025.4/bin/gmx
+Data prefix:  /usr/local/gromacs2025.4
+Working dir:  /home/rad/Desktop/eboczko/pocket_analysis_20261109
+Command line:
+  gmx trjconv -s /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300/07_ligand_md/GO_6983_alternatives/cluster_003_S2_142ns_build_20261021_121405/apo/prep/md_100ns.tpr -f /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300/07_ligand_md/GO_6983_alternatives/cluster_003_S2_142ns_build_20261021_121405/apo/prep/md_100ns.xtc -dump 0 -pbc whole -o apo_ref.gro
+
+Will write gro: Coordinate file in Gromos-87 format
+Reading file /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300/07_ligand_md/GO_6983_alternatives/cluster_003_S2_142ns_build_20261021_121405/apo/prep/md_100ns.tpr, VERSION 2025.4 (single precision)
+Reading file /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300/07_ligand_md/GO_6983_alternatives/cluster_003_S2_142ns_build_20261021_121405/apo/prep/md_100ns.tpr, VERSION 2025.4 (single precision)
+Group     0 (         System) has 186961 elements
+Group     1 (        Protein) has  9618 elements
+Group     2 (      Protein-H) has  4870 elements
+Group     3 (        C-alpha) has   623 elements
+Group     4 (       Backbone) has  1869 elements
+Group     5 (      MainChain) has  2491 elements
+Group     6 (   MainChain+Cb) has  3066 elements
+Group     7 (    MainChain+H) has  3087 elements
+Group     8 (      SideChain) has  6531 elements
+Group     9 (    SideChain-H) has  2379 elements
+Group    10 (    Prot-Masses) has  9618 elements
+Group    11 (    non-Protein) has 177343 elements
+Group    12 (          Other) has    58 elements
+Group    13 (            SP2) has    58 elements
+Group    14 (             NA) has   179 elements
+Group    15 (             CL) has   172 elements
+Group    16 (          Water) has 176934 elements
+Group    17 (            SOL) has 176934 elements
+Group    18 (      non-Water) has 10027 elements
+Group    19 (            Ion) has   351 elements
+Group    20 ( Water_and_ions) has 177285 elements
+Select a group: Reading frame       0 time    0.000   
+Precision of /home/rad/Desktop/eboczko/1U7F_WT_R361H_20260911_003300/07_ligand_md/GO_6983_alternatives/cluster_003_S2_142ns_build_20261021_121405/apo/prep/md_100ns.xtc is 0.001 (nm)
+Reading frame       1 time   10.000   
+Dumping frame at t= 0 ps
+ ->  frame      0 time    0.000      
+Last written: frame      0 time    0.000
+
+
+GROMACS reminds you: "Don't Grumble, Give a Whistle !" (Monty Python)
+
+Note that major changes are planned in future for trjconv, to improve usability and utility.
+Select group for output
+Selected 1: 'Protein'

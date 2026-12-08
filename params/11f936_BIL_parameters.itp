@@ -1,0 +1,57 @@
+
+[ bondtypes ]
+;      i        j  func           b0           kb
+
+
+[ angletypes ]
+;      i        j        k  func       theta0       ktheta          ub0          kub
+   CG2O2    CG301   CG2R61     5   107.500000   334.720000   0.00000000         0.00
+  CG2RC0   NG2R51    CG321     5   121.600000    72.717920   0.00000000         0.00
+
+
+[ dihedraltypes ]
+;      i        j        k        l  func         phi0         kphi  mult
+   OG2D1    CG2O2    CG301   CG2R61     9     0.000000     2.928800     1
+   OG2D1    CG2O2    CG301   CG2R61     9   180.000000     1.255200     3
+   OG311    CG2O2    CG301   CG2R61     9   180.000000     3.891120     2
+   OG311    CG2O2    CG301   CG2R61     9   180.000000     0.502080     3
+  CG2R61   CG2R61    CG301    CG2O2     9     0.000000     0.836800     2
+  CG2R61   CG2RC0   NG2R51    CG321     9     0.000000    28.911440     2
+  CG2RC0   CG2RC0   NG2R51    CG321     9   180.000000    34.601680     2
+  NG2R51    CG321    CG321    OG301     9     0.000000     4.351360     1
+  NG2R51    CG321    CG321    OG301     9     0.000000     3.054320     3
+   CG321    CG321   NG2R51   CG2RC0     9     0.000000     1.631760     1
+   CG321    CG321   NG2R51   CG2RC0     9     0.000000     1.757280     2
+   CG321    CG321   NG2R51   CG2RC0     9     0.000000     0.334720     3
+   CG321    CG321   NG2R51   CG2RC0     9     0.000000     0.251040     4
+    HGA2    CG321   NG2R51   CG2RC0     9     0.000000     0.000000     3
+
+
+[ dihedraltypes ]
+; 'improper' dihedrals 
+;      i        j        k        l  func         phi0         kphi
+
+; exact-tuple backfill from server ff
+[ bondtypes ]
+   CG2O2    CG301     1   0.15220000    167360.00
+[ angletypes ]
+   CG321    CG321   NG2R51     5   120.000000   585.760000   0.00000000         0.00
+   CG2O2    CG301    CG331     5   108.000000   435.136000   0.00000000         0.00
+   CG301    CG2O2    OG2D1     5   125.000000   585.760000   0.24420000     16736.00
+   CG301    CG2O2    OG311     5   110.500000   460.240000   0.00000000         0.00
+[ dihedraltypes ]
+  NG2R51    CG321    CG321     HGA2     9     0.000000     0.836800     3
+   CG321    CG321   NG2R51   CG2R53     9     0.000000     1.631760     1
+   CG321    CG321   NG2R51   CG2R53     9     0.000000     1.757280     2
+   CG321    CG321   NG2R51   CG2R53     9     0.000000     0.334720     3
+   CG321    CG321   NG2R51   CG2R53     9     0.000000     0.251040     4
+   CG311   CG2R53   NG2R51   CG2RC0     9   180.000000    13.765360     2
+   CG311   CG2R53   NG2R50   CG2RC0     9   180.000000    20.585280     2
+   CG311    CG321    CG321    NG301     9   180.000000     0.669440     1
+   CG311    CG321    CG321    NG301     9     0.000000     1.631760     2
+  CG2R61    CG321    CG321    NG301     9     0.000000     0.167360     3
+   CG2O2    CG301    CG331     HGA3     9     0.000000     0.836800     3
+   OG2D1    CG2O2    CG301    CG331     9   180.000000     0.209200     6
+   OG311    CG2O2    CG301    CG331     9   180.000000     0.209200     6
+   CG301    CG2O2    OG311     HGP1     9   180.000000     8.577200     2
+   CG2O2    CG301    OG2D1    OG311     2     0.000000   543.920000

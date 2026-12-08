@@ -1,0 +1,5 @@
+=== REV_S2_142 matched MM/GBSA (protein_B_vs_AC, 20-50 ns) ===
+holo REV   = -61.09 kcal/mol
+apo         = -97.58 kcal/mol
+ddG = holo - apo = +36.49 kcal/mol
+NO RESTORE (ligand does not strengthen the interface)

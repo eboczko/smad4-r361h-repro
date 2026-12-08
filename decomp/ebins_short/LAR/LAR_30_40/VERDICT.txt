@@ -1,0 +1,5 @@
+=== LAR_30_40 matched MM/GBSA (protein_B_vs_AC, 30-40 ns) ===
+holo LAR   = -104.26 kcal/mol
+apo         = -100.84 kcal/mol
+ddG = holo - apo = -3.42 kcal/mol
+RESTORE

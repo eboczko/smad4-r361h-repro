@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    38:
+HEADER 0  - Pocket Score                      : -0.1568
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    29
+HEADER 3  - Mean alpha-sphere radius          : 3.9435
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5200
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 7.7500
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.8750
+HEADER 9  - Pocket volume (Monte Carlo)       : 476.7028
+HEADER 10 - Pocket volume (convex hull)       : 46.3514
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.1379
+ATOM   6334   CG ARG   531      80.930  82.370  65.620  0.00  0.00           C 0
+ATOM   3196    O TYR   322      79.700  79.850  70.280  0.56  5.36           O 0
+ATOM   3518   CB SER   343      79.030  76.330  68.510  0.00  0.00           C 0
+ATOM   6392  NE2 GLN   534      84.630  80.790  69.210  0.52  8.75           N 0
+ATOM   3172  OE1 GLU   321      82.620  74.300  68.970  0.57  8.57           O 0
+ATOM   3165   CB GLU   321      81.270  75.210  71.130  0.00  0.00           C 0
+ATOM   3168   CG GLU   321      82.640  74.630  71.300  0.00  0.00           C 0
+ATOM   3163   CA GLU   321      80.730  75.870  72.450  0.00  0.00           C 0
+ATOM   3160    O PRO   320      82.110  75.750  74.810  0.44  7.50           O 0
+ATOM   6314   CB HIS   530      80.490  83.700  70.800  0.00  0.00           C 0
+ATOM   6317  ND1 HIS   530      79.220  82.810  72.840  0.58  3.28           N 0
+ATOM   3173  OE2 GLU   321      84.450  73.590  70.060  0.00  0.00           O 0
+ATOM   3171   CD GLU   321      83.320  74.120  70.050  0.00  0.00           C 0
+ATOM   6337   CD ARG   531      80.050  81.710  64.590  0.00  0.00           C 0
+ATOM   6340   NE ARG   531      80.900  81.400  63.440  0.41  5.47           N 0
+ATOM   6343  NH1 ARG   531      79.490  79.770  62.480  0.00  0.00           N 0
+ATOM   6342   CZ ARG   531      80.570  80.550  62.450  0.00  0.00           C 0
+ATOM   3176    N TYR   322      79.480  77.920  72.160  0.00  0.00           N 0
+ATOM   3191  CD2 TYR   322      78.450  78.870  75.510  0.00  0.00           C 0
+ATOM   3180   CB TYR   322      77.960  79.550  73.200  0.00  0.00           C 0
+ATOM   6391  OE1 GLN   534      85.430  81.110  67.140  0.00  0.00           O 0
+ATOM   6346  NH2 ARG   531      81.380  80.440  61.400  0.36  6.56           N 0
+ATOM   3524    O SER   343      76.800  77.200  66.240  0.65  8.57           O 0
+ATOM   3201   CB TRP   323      76.800  80.790  67.530  0.00  0.00           C 0
+TER
+END

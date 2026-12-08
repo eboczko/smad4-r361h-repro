@@ -1,0 +1,52 @@
+nohup: ignoring input
+[a] 142ns frame from fitted traj
+[b] fpocket on it
+[c] pick S2 pocket nearest C-His399
+His399 anchor n=3 [57.503338 55.456665 56.63667 ]
+  pocket10_atm.pdb       dist=57.2  natoms=33
+  pocket11_atm.pdb       dist=69.3  natoms=13
+  pocket12_atm.pdb       dist=74.8  natoms=19
+  pocket13_atm.pdb       dist=48.5  natoms=46
+  pocket14_atm.pdb       dist=59.7  natoms=14
+  pocket15_atm.pdb       dist=47.2  natoms=39
+  pocket16_atm.pdb       dist=37.4  natoms=16
+  pocket17_atm.pdb       dist=37.2  natoms=23
+  pocket18_atm.pdb       dist=48.3  natoms=18
+  pocket19_atm.pdb       dist=31.0  natoms=16
+  pocket1_atm.pdb        dist=45.7  natoms=26
+  pocket20_atm.pdb       dist=39.2  natoms=16
+  pocket21_atm.pdb       dist=50.9  natoms=15
+  pocket22_atm.pdb       dist=75.0  natoms=14
+  pocket23_atm.pdb       dist=60.4  natoms=16
+  pocket24_atm.pdb       dist=30.2  natoms=27
+  pocket25_atm.pdb       dist=59.9  natoms=32
+  pocket26_atm.pdb       dist=38.1  natoms=60
+  pocket27_atm.pdb       dist=53.0  natoms=28
+  pocket28_atm.pdb       dist=69.3  natoms=12
+  pocket29_atm.pdb       dist=58.9  natoms=14
+  pocket2_atm.pdb        dist=45.7  natoms=31
+  pocket30_atm.pdb       dist=61.7  natoms=33
+  pocket31_atm.pdb       dist=41.9  natoms=30
+  pocket32_atm.pdb       dist=54.6  natoms=17
+  pocket33_atm.pdb       dist=77.0  natoms=23
+  pocket34_atm.pdb       dist=26.5  natoms=18
+  pocket35_atm.pdb       dist=39.9  natoms=17
+  pocket36_atm.pdb       dist=67.0  natoms=20
+  pocket37_atm.pdb       dist=53.2  natoms=30
+  pocket38_atm.pdb       dist=35.1  natoms=24
+  pocket39_atm.pdb       dist=50.6  natoms=25
+  pocket3_atm.pdb        dist=47.4  natoms=79
+  pocket40_atm.pdb       dist=52.5  natoms=13
+  pocket41_atm.pdb       dist=69.9  natoms=13
+  pocket4_atm.pdb        dist=62.3  natoms=30
+  pocket5_atm.pdb        dist=60.1  natoms=23
+  pocket6_atm.pdb        dist=61.7  natoms=18
+  pocket7_atm.pdb        dist=60.2  natoms=40
+  pocket8_atm.pdb        dist=47.6  natoms=23
+  pocket9_atm.pdb        dist=82.2  natoms=13
+S2 pocket = pocket34_atm.pdb dist=26.5
+[d] mdpocket across 200ns
+DONE
+snapshot pock_volume pock_asa pock_pol_asa pock_apol_asa pock_asa22 pock_pol_asa22 pock_apol_asa22 nb_AS mean_as_ray mean_as_solv_acc apol_as_prop mean_loc_hyd_dens hydrophobicity_score volume_score polarity_score charge_score prop_polar_atm as_density as_max_dst convex_hull_volume nb_abpa ALA ARG ASN ASP CYS GLN GLU GLY HIS ILE LEU LYS MET PHE PRO SER THR TRP TYR VAL
+1 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0 0.00 0.00 0.00 0.00 0.00 0.00 0 0 0.00 0.00 -1.00 0.00 0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+2002 mdpout_descriptors.txt

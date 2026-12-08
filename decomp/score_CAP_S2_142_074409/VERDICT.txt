@@ -1,0 +1,5 @@
+=== CAP_S2_142 matched MM/GBSA (protein_B_vs_AC, 20-100 ns) ===
+holo CAP   = -88.50 kcal/mol
+apo         = -83.74 kcal/mol
+ddG = holo - apo = -4.76 kcal/mol
+RESTORE

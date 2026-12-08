@@ -1,0 +1,60 @@
+                     :-) GROMACS - gmx trjconv, 2025.4 (-:
+
+Executable:   /usr/local/gromacs2025.4/bin/gmx
+Data prefix:  /usr/local/gromacs2025.4
+Working dir:  /home/rad/Desktop/eboczko/pocket_analysis_20261109
+Command line:
+  gmx trjconv -s apo_ref.gro -f apo_whole.xtc -fit rot+trans -o apo_fit.xtc
+
+Will write xtc: Compressed trajectory (portable xdr format): xtc
+
+WARNING: If there are molecules in the input trajectory file
+         that are broken across periodic boundaries, they
+         cannot be made whole (or treated as whole) without
+         you providing a run input file.
+
+Group     0 (         System) has  9618 elements
+Group     1 (        Protein) has  9618 elements
+Group     2 (      Protein-H) has  4870 elements
+Group     3 (        C-alpha) has   623 elements
+Group     4 (       Backbone) has  1869 elements
+Group     5 (      MainChain) has  2491 elements
+Group     6 (   MainChain+Cb) has  3066 elements
+Group     7 (    MainChain+H) has  3087 elements
+Group     8 (      SideChain) has  6531 elements
+Group     9 (    SideChain-H) has  2379 elements
+Select a group: Group     0 (         System) has  9618 elements
+Group     1 (        Protein) has  9618 elements
+Group     2 (      Protein-H) has  4870 elements
+Group     3 (        C-alpha) has   623 elements
+Group     4 (       Backbone) has  1869 elements
+Group     5 (      MainChain) has  2491 elements
+Group     6 (   MainChain+Cb) has  3066 elements
+Group     7 (    MainChain+H) has  3087 elements
+Group     8 (      SideChain) has  6531 elements
+Group     9 (    SideChain-H) has  2379 elements
+Select a group: Reading frame       0 time    0.000   
+Precision of apo_whole.xtc is 0.001 (nm)
+Using output precision of 0.001 (nm)
+Reading frame       1 time  100.000    ->  frame      0 time    0.000      Reading frame       2 time  200.000    ->  frame      1 time  100.000      Reading frame       3 time  300.000    ->  frame      2 time  200.000      Reading frame       4 time  400.000    ->  frame      3 time  300.000      Reading frame       5 time  500.000    ->  frame      4 time  400.000      Reading frame       6 time  600.000    ->  frame      5 time  500.000      Reading frame       7 time  700.000    ->  frame      6 time  600.000      Reading frame       8 time  800.000    ->  frame      7 time  700.000      Reading frame       9 time  900.000    ->  frame      8 time  800.000      Reading frame      10 time 1000.000    ->  frame      9 time  900.000      Reading frame      11 time 1100.000    ->  frame     10 time 1000.000      Reading frame      12 time 1200.000    ->  frame     11 time 1100.000      Reading frame      13 time 1300.000    ->  frame     12 time 1200.000      Reading frame      14 time 1400.000    ->  frame     13 time 1300.000      Reading frame      15 time 1500.000    ->  frame     14 time 1400.000      Reading frame      16 time 1600.000    ->  frame     15 time 1500.000      Reading frame      17 time 1700.000    ->  frame     16 time 1600.000      Reading frame      18 time 1800.000    ->  frame     17 time 1700.000      Reading frame      19 time 1900.000    ->  frame     18 time 1800.000      Reading frame      20 time 2000.000    ->  frame     19 time 1900.000      Reading frame      30 time 3000.000    ->  frame     29 time 2900.000      Reading frame      40 time 4000.000    ->  frame     39 time 3900.000      Reading frame      50 time 5000.000    ->  frame     49 time 4900.000      Reading frame      60 time 6000.000    ->  frame     59 time 5900.000      Reading frame      70 time 7000.000    ->  frame     69 time 6900.000      Reading frame      80 time 8000.000    ->  frame     79 time 7900.000      Reading frame      90 time 9000.000    ->  frame     89 time 8900.000      Reading frame     100 time 10000.000    ->  frame     99 time 9900.000      Reading frame     110 time 11000.000    ->  frame    109 time 10900.000      Reading frame     120 time 12000.000    ->  frame    119 time 11900.000      Reading frame     130 time 13000.000    ->  frame    129 time 12900.000      Reading frame     140 time 14000.000    ->  frame    139 time 13900.000      Reading frame     150 time 15000.000    ->  frame    149 time 14900.000      Reading frame     160 time 16000.000    ->  frame    159 time 15900.000      Reading frame     170 time 17000.000    ->  frame    169 time 16900.000      Reading frame     180 time 18000.000    ->  frame    179 time 17900.000      Reading frame     190 time 19000.000    ->  frame    189 time 18900.000      Reading frame     200 time 20000.000    ->  frame    199 time 19900.000      Reading frame     300 time 30000.000    ->  frame    299 time 29900.000      Reading frame     400 time 40000.000    ->  frame    399 time 39900.000      Reading frame     500 time 50000.000    ->  frame    499 time 49900.000      Reading frame     600 time 60000.000    ->  frame    599 time 59900.000      Reading frame     700 time 70000.000    ->  frame    699 time 69900.000      Reading frame     800 time 80000.000    ->  frame    799 time 79900.000      Reading frame     900 time 90000.000    ->  frame    899 time 89900.000      Reading frame    1000 time 100000.000    ->  frame    999 time 99900.000      Reading frame    1100 time 110000.000    ->  frame   1099 time 109900.000      Reading frame    1200 time 120000.000    ->  frame   1199 time 119900.000      Reading frame    1300 time 130000.000    ->  frame   1299 time 129900.000      Reading frame    1400 time 140000.000    ->  frame   1399 time 139900.000      Reading frame    1500 time 150000.000    ->  frame   1499 time 149900.000      Reading frame    1600 time 160000.000    ->  frame   1599 time 159900.000      Reading frame    1700 time 170000.000    ->  frame   1699 time 169900.000      Reading frame    1800 time 180000.000    ->  frame   1799 time 179900.000      Reading frame    1900 time 190000.000    ->  frame   1899 time 189900.000      Reading frame    2000 time 200000.000    ->  frame   1999 time 199900.000      Last frame       2000 time 200000.000   
+ ->  frame   2000 time 200000.000      
+Last written: frame   2000 time 200000.000
+
+
+GROMACS reminds you: "We are perhaps not far removed from the time when we shall be able to submit the bulk of chemical phenomena to calculation." (Joseph Gay-Lussac, 1808)
+
+Note that major changes are planned in future for trjconv, to improve usability and utility.
+
+WARNING: Masses and atomic (Van der Waals) radii will be guessed
+         based on residue and atom names, since they could not be
+         definitively assigned from the information in your input
+         files. These guessed numbers might deviate from the mass
+         and radius of the atom type. Please check the output
+         files if necessary. Note, that this functionality may
+         be removed in a future GROMACS version. Please, consider
+         using another file format for your input.
+
+Select group for least squares fit
+Selected 4: 'Backbone'
+Select group for output
+Selected 1: 'Protein'

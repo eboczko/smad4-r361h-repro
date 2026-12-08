@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    20:
+HEADER 0  - Pocket Score                      : -0.0614
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.8115
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4725
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 10.2500
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.2500
+HEADER 9  - Pocket volume (Monte Carlo)       : 186.0304
+HEADER 10 - Pocket volume (convex hull)       : 9.2648
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0500
+ATOM   2923   CB MET   414      44.480  83.280  72.470  0.00  0.00           C 0
+ATOM   2929   SD MET   414      42.030  82.160  73.440  0.00  0.00           S 0
+ATOM   2017   CA GLY   359      41.450  85.820  75.380  0.00  0.00           C 0
+ATOM   2942    O GLY   415      44.470  86.810  70.360  0.61  4.29           O 0
+ATOM   2947   CB SER   416      43.060  89.520  69.600  0.00  0.00           C 0
+ATOM   2022    N PHE   360      43.670  86.680  75.040  0.66  4.37           N 0
+ATOM   2014    O GLN   358      39.890  87.690  76.880  0.00  0.00           O 0
+ATOM   2936    N GLY   415      44.180  84.140  69.350  0.00  0.00           N 0
+ATOM   2950   OG SER   416      42.780  90.950  69.530  0.00  9.64           O 0
+ATOM   2054  OE2 GLU   361      43.430  93.480  75.600  0.52  8.57           O 0
+ATOM   2026   CB PHE   360      45.920  87.100  73.950  0.00  0.00           C 0
+ATOM   2042    N GLU   361      45.060  88.920  76.530  0.61  3.28           N 0
+ATOM   2953    O SER   416      45.780  89.330  70.390  0.79  2.14           O 0
+ATOM   2046   CB GLU   361      44.680  91.180  77.330  0.00  0.00           C 0
+ATOM   2049   CG GLU   361      45.220  91.940  76.080  0.00  0.00           C 0
+ATOM   2967    O PRO   417      45.470  92.840  69.950  0.26  5.36           O 0
+TER
+END

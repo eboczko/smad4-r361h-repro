@@ -1,12 +1,13 @@
-# SMAD4(R361H)–SMAD3 restoration — reproducibility deposit (v1: protein systems)
+# SMAD4(R361H)–SMAD3 restoration — reproducibility deposit
 
 Input files, force field, and run settings to reproduce the molecular-dynamics
 systems behind *"In-silico repurposing of FDA-approved drugs to restore the
 SMAD4(R361H)–SMAD3 tumor-suppressor complex."*
 
-This v1 covers the **protein (apo) systems** — the wild-type and R361H mutant
-SMAD3–SMAD4 heterotrimer MD. Ligand parameterization, docking, and holo/apo
-MM/GBSA (Parts C–E of the protocol) will be added in v2.
+Two parts. **v1** covers the **protein (apo) systems** — the wild-type and R361H
+mutant SMAD3–SMAD4 heterotrimer MD. **v2** adds the **ligand half**: CGenFF ligand
+parameters, the S2 docking screen, and the per-residue MM/GBSA decomposition behind
+the per-compound restoration results.
 
 Large trajectories (`.xtc`, ~7 GB each) are **not** in this repo; they are
 deposited separately on Zenodo (DOI: **PENDING — insert before submission**).
@@ -38,6 +39,23 @@ frame/                             Five evenly spaced mutant inspection snapshot
 pocket/                            fpocket on the mutant snapshots, ranked by
                                    proximity to the His361/Asp408 LESION — not to
                                    S2 — plus the raw fpocket report. See Scope below.
+params/                            Ligand CGenFF parameters per batch (.str/.mol2/.itp/.prm)
+                                   plus the backfilled <RESN>_parameters.itp files that let
+                                   grompp resolve a new ligand (see Scope).
+docking/                           The rigid S2 receptor (receptor_160ns.pdbqt), the focused
+                                   S2 re-dock of the approved library, wt-vs-mut dock
+                                   summaries, and the pose/site clustering (audit copy).
+decomp/                            Per-residue MM/GBSA: settings and chain-index files for
+                                   the 40-cell within-8 chain-split decomposition, the
+                                   per-run reference.pdb (author chains + native resids),
+                                   and the run verdicts.
+tables/                            Derived result sheets: the corrected bridge decomposition
+                                   (v3 and v3clean) and bridge contact-persistence, with
+                                   their source CSVs.
+pocket_openness/                   fpocket/mdpocket openness scan of the apo-mutant
+                                   trajectory, behind the cryptic-site analysis.
+scripts/eboczko_scripts/           The campaign script set (build, run, score, analyse).
+scripts/desktop_strays/            Scripts that lived outside scripts/ on the workstation.
 ```
 
 ## The pipeline (rough path)
@@ -69,10 +87,17 @@ preparation — step-by-step protocol."* In brief:
 
 ## Scope and known limits of v1
 
-- **Window covered.** The deposited frames and the apo analysis they came from span
-  **20–100 ns**. The 100–200 ns production segment is not represented here, and neither
-  are the two frames the ligand campaign is built on: the **142 ns** holo build frame and
-  the **160 ns** rigid docking receptor. Both ship with v2.
+- **Frames.** `frame/` carries the five 20–100 ns inspection snapshots **and** the two
+  frames the ligand campaign is built on: the **142 ns** holo build frame and the **160 ns**
+  rigid docking receptor. Both were dumped with `-pbc cluster` over a protein+SP2 index
+  (`frame/prot_sp2.ndx`, 9676 atoms) so the trimer is assembled into one periodic image and
+  the phosphoserines are retained. `-pbc whole` alone is **not** sufficient: the three chains
+  are separate molecules and come out split across the box (bounding boxes of ~170 Å).
+- **Derived sheets.** `tables/Decomp_Bridges_CORRECTED_v3clean.xlsx` is the reference
+  per-residue decomposition — three decorrelated windows, 20–50 / 50–100 / 100–200 ns. The
+  `_v3` file additionally carries a 20–200 ns aggregate that is **invalid**: its `trjcat`
+  produced a trajectory identical to the 20–50 ns window, so every aggregate row duplicates
+  20–50. Read `v3clean`. Both are script-generated, no manual step.
 - **`pocket/` is the lesion screen.** `interface_pocket_ranking.csv` ranks fpocket
   cavities by distance to His361 and Asp408 (columns `His_distance_A`, `Asp_distance_A`),
   and `frame/snapshot_centers.csv` holds provisional His/Asp midpoints that are
@@ -96,10 +121,10 @@ preparation — step-by-step protocol."* In brief:
 ## Software
 
 GROMACS 2025.4 · CHARMM36 Jul-2022 + CGenFF 4.6 · charmm2gmx 0.7.dev45 · PyMOL
-(mutagenesis). Ligand/docking tooling (RDKit, Meeko, AutoDock Vina, CGenFF
-**5.0**, gmx_MMPBSA, MDAnalysis) ships with v2. Note the version split: the protein
-force field here is the CGenFF **4.6** port; the v2 ligand parameters were generated
-on CGenFF **5.0**.
+(mutagenesis). Ligand and docking tooling, included in v2: RDKit, Meeko, AutoDock Vina
+(exhaustiveness 16), CGenFF **5.0**, gmx_MMPBSA 1.6.4, MDAnalysis, fpocket/mdpocket. Note
+the version split — the protein force field here is the CGenFF **4.6** port, while the
+ligand parameters were generated on CGenFF **5.0**.
 
 ## Citing the structure and force field
 

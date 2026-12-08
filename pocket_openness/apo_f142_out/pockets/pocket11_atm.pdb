@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : -0.0194
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8538
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5372
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : -13.2000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 211.6612
+HEADER 10 - Pocket volume (convex hull)       : 3.4814
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0625
+ATOM   7503   CA HIS   289      61.530  12.980   1.930  0.00  0.00           C 0
+ATOM   7514  CD2 HIS   289      62.080  15.870   1.140  0.00  0.00           C 0
+ATOM   7835  OD2 ASP   310      66.760  10.840   3.420  0.63  4.29           O 0
+ATOM   7834  OD1 ASP   310      67.920  10.580   1.640  0.53  5.36           O 0
+ATOM   7500    O ARG   288      61.200  12.070  -0.600  0.39  5.36           O 0
+ATOM   7508  ND1 HIS   289      62.630  16.430   3.220  0.76  4.37           N 0
+ATOM   7512  NE2 HIS   289      62.550  17.170   1.190  0.00  0.00           N 0
+ATOM   7509   CG HIS   289      62.100  15.470   2.390  0.00  0.00           C 0
+ATOM   7517    O HIS   289      62.670  11.380   3.360  0.58  3.21           O 0
+ATOM   7537    N GLY   291      61.900   8.430   1.830  0.60  1.09           N 0
+ATOM   7539   CA GLY   291      62.620   7.310   1.100  0.00  0.00           C 0
+ATOM   7845   OG SER   311      66.250  13.340   6.680  0.58  8.57           O 0
+ATOM   7505   CB HIS   289      61.650  14.120   3.000  0.00  0.00           C 0
+TER
+END

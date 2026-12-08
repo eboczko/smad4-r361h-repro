@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : 0.0354
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.8660
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4424
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 22.7000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 268.7444
+HEADER 10 - Pocket volume (convex hull)       : 13.6788
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.1600
+ATOM    846    N GLU   284      69.760  93.590 111.620  0.34  2.19           N 0
+ATOM    860    O GLU   284      68.070  91.190 112.430  0.00  0.00           O 0
+ATOM    925   CG ARG   288      69.750  88.330 113.300  0.00  0.00           C 0
+ATOM    931   NE ARG   288      71.830  89.350 114.160  0.52  8.75           N 0
+ATOM    486    O GLY   259      69.640  82.000 107.360  0.33  5.36           O 0
+ATOM    674   CA GLY   272      71.580  83.650 104.700  0.00  0.00           C 0
+ATOM    670    C LEU   271      69.840  83.660 102.970  0.00  0.00           C 0
+ATOM    972   CD ILE   290      65.410  85.860 106.680  0.00  0.00           C 0
+ATOM    671    O LEU   271      70.120  84.800 102.660  0.64  3.21           O 0
+ATOM    907   NE ARG   287      69.980  91.770 107.440  0.62  6.56           N 0
+ATOM    829    O ALA   282      73.700  93.770 110.140  0.43  8.57           O 0
+ATOM    904   CD ARG   287      69.260  90.900 106.480  0.00  0.00           C 0
+ATOM    788  NH1 ARG   279      73.150  90.500 103.810  0.39  9.84           N 0
+ATOM    678    O GLY   272      73.550  85.030 104.280  0.00  0.00           O 0
+ATOM    917    O ARG   287      67.890  86.430 109.620  0.64  5.36           O 0
+ATOM    151   OH TYR   237      67.040  88.310 103.390  0.39  1.07           O 0
+ATOM    791  NH2 ARG   279      71.170  89.860 102.940  0.43  2.19           N 0
+ATOM    898   CB ARG   287      68.230  89.380 108.400  0.00  0.00           C 0
+TER
+END

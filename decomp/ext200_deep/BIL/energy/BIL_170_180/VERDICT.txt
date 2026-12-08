@@ -1,0 +1,5 @@
+=== BIL_170_180 matched MM/GBSA (protein_B_vs_AC, 170-180 ns) ===
+holo BIL   = -95.34 kcal/mol
+apo         = -101.60 kcal/mol
+ddG = holo - apo = +6.26 kcal/mol
+NO RESTORE (ligand does not strengthen the interface)

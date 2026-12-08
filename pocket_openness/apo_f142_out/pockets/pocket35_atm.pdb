@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    35:
+HEADER 0  - Pocket Score                      : -0.1413
+HEADER 1  - Drug Score                        : 0.0020
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.1315
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6568
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 66.6000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 6.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 289.7108
+HEADER 10 - Pocket volume (convex hull)       : 9.9020
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.5556
+ATOM   4581    O TYR   413      73.100  98.350  56.800  0.62  8.57           O 0
+ATOM   4595  CD2 LEU   414      68.800  96.640  58.690  0.00  0.00           C 0
+ATOM   4584   CA LEU   414      70.970  98.900  58.460  0.00  0.00           C 0
+ATOM   4600    O LEU   414      70.030 100.720  57.090  0.00  0.00           O 0
+ATOM   4578  CE2 TYR   413      73.810  93.960  55.680  0.00  0.00           C 0
+ATOM   4937    O LYS   436      70.370  93.260  58.220  0.90  1.07           O 0
+ATOM   4573   CZ TYR   413      74.450  94.570  54.620  0.00  0.00           C 0
+ATOM   4574   OH TYR   413      74.160  94.280  53.310  0.00  0.00           O 0
+ATOM   4907  CG1 ILE   435      66.660  93.240  56.480  0.00  0.00           C 0
+ATOM   4910   CD ILE   435      66.060  93.200  55.080  0.00  0.00           C 0
+ATOM   4929   CE LYS   436      74.010  89.360  55.360  0.00  0.00           C 0
+ATOM   4932   NZ LYS   436      75.190  89.270  54.520  0.39  9.84           N 0
+ATOM   4336  CH2 TRP   398      70.170  88.020  53.840  0.00  0.00           C 0
+ATOM   4334  CZ2 TRP   398      71.420  87.570  54.310  0.00  0.00           C 0
+ATOM   4920   CB LYS   436      71.530  90.670  56.920  0.00  0.00           C 0
+ATOM   4332  CZ3 TRP   398      68.970  88.100  54.610  0.00  0.00           C 0
+ATOM   4916    N LYS   436      69.100  91.000  57.310  0.82  2.19           N 0
+TER
+END

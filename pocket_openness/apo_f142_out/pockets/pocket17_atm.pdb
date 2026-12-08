@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    17:
+HEADER 0  - Pocket Score                      : -0.0505
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    32
+HEADER 3  - Mean alpha-sphere radius          : 3.8720
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4661
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 17.3333
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 305.0870
+HEADER 10 - Pocket volume (convex hull)       : 21.7385
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.0625
+ATOM   2030  CD1 PHE   360      48.420  86.560  73.910  0.00  0.00           C 0
+ATOM   2953    O SER   416      45.780  89.330  70.390  0.79  2.14           O 0
+ATOM   3658   OH TYR   353      51.000  85.110  71.030  0.75  7.50           O 0
+ATOM   2935    O MET   414      46.250  83.750  70.020  0.68  3.21           O 0
+ATOM   2941    C GLY   415      44.430  86.670  69.170  0.00  0.00           C 0
+ATOM   2038  CE2 PHE   360      49.060  89.230  74.450  0.00  0.00           C 0
+ATOM   2034   CZ PHE   360      50.110  88.310  74.130  0.00  0.00           C 0
+ATOM   2958   CA PRO   417      47.190  91.480  68.950  0.00  0.00           C 0
+ATOM   4430  OD2 ASP   404      51.450  89.560  67.080  0.00  0.00           O 0
+ATOM   4140   CD LYS   385      53.330  84.550  66.650  0.00  0.00           C 0
+ATOM   4429  OD1 ASP   404      51.260  89.910  64.880  0.00  0.00           O 0
+ATOM   2938   CA GLY   415      44.500  85.310  68.530  0.00  0.00           C 0
+ATOM   2943    N SER   416      44.320  87.710  68.340  0.59  6.56           N 0
+ATOM   4125   CA GLY   384      54.630  88.780  71.060  0.00  0.00           C 0
+ATOM   4446  CD2 HIS   405      52.770  94.170  69.400  0.00  0.00           C 0
+ATOM   4086    O LEU   381      51.740  91.660  73.630  0.43  3.21           O 0
+ATOM   4444  NE2 HIS   405      51.480  94.380  69.710  0.59  2.19           N 0
+ATOM   2954    N PRO   417      46.240  90.530  68.430  0.65  1.09           N 0
+ATOM   2032  CE1 PHE   360      49.740  87.020  73.810  0.00  0.00           C 0
+ATOM   2955   CD PRO   417      45.960  90.810  67.070  0.00  0.00           C 0
+ATOM   2963   CG PRO   417      47.180  91.540  66.530  0.00  0.00           C 0
+ATOM   2952    C SER   416      45.480  89.690  69.240  0.00  0.00           C 0
+ATOM   2968    N SER   418      47.420  92.760  71.020  0.65  2.19           N 0
+TER
+END

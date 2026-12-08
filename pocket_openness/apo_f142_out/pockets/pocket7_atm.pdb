@@ -1,0 +1,62 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.0343
+HEADER 1  - Drug Score                        : 0.0061
+HEADER 2  - Number of alpha spheres           :    56
+HEADER 3  - Mean alpha-sphere radius          : 3.8884
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5115
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 11.0000
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 4.3846
+HEADER 9  - Pocket volume (Monte Carlo)       : 544.4619
+HEADER 10 - Pocket volume (convex hull)       : 160.5560
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 13.3043
+HEADER 13 - Number of apolar alpha sphere     :    23
+HEADER 14 - Proportion of apolar alpha sphere : 0.4107
+ATOM   8933  CZ2 TRP   380      54.960  10.610  18.120  0.00  0.00           C 0
+ATOM   8925  NE1 TRP   380      54.470  12.600  19.530  0.60  4.37           N 0
+ATOM   9077  CG1 VAL   389      50.210  11.600  17.420  0.00  0.00           C 0
+ATOM   8814  NH1 ARG   373      48.460   8.820  19.140  0.57  7.66           N 0
+ATOM   8117    C PRO   328      57.030   8.920  27.980  0.00  0.00           C 0
+ATOM   8119    N ALA   329      56.560  10.210  27.900  0.00  0.00           N 0
+ATOM   8121   CA ALA   329      55.940  10.600  26.710  0.00  0.00           C 0
+ATOM   8123   CB ALA   329      54.720  11.530  27.050  0.00  0.00           C 0
+ATOM   7918   CB GLN   316      56.000   8.670  20.820  0.00  0.00           C 0
+ATOM   8773  CG2 THR   371      48.320   1.780  19.030  0.00  0.00           C 0
+ATOM   8811   NE ARG   373      48.600   6.730  17.960  0.66  2.19           N 0
+ATOM   9205  OE1 GLU   397      47.540   4.720  16.320  0.69  6.43           O 0
+ATOM   8817  NH2 ARG   373      46.720   7.940  17.940  0.50  7.66           N 0
+ATOM   8808   CD ARG   373      50.070   6.560  17.890  0.00  0.00           C 0
+ATOM   8778    O THR   371      51.340   2.780  20.980  0.59  7.50           O 0
+ATOM   8798    N ARG   373      52.970   5.070  17.680  0.72  1.09           N 0
+ATOM   7930    O GLN   316      55.950   5.570  21.130  0.54  4.29           O 0
+ATOM   8769   CB THR   371      48.780   1.300  20.420  0.00  0.00           C 0
+ATOM   8717   CB ARG   368      47.670   3.590  25.120  0.00  0.00           C 0
+ATOM   8736    O ARG   368      50.560   3.590  24.340  0.00  0.00           O 0
+ATOM   7925  OE1 GLN   316      54.670   8.420  23.750  0.00  0.00           O 0
+ATOM   7921   CG GLN   316      56.020   9.570  22.090  0.00  0.00           C 0
+ATOM   7943   CD PRO   318      55.710   4.780  25.360  0.00  0.00           C 0
+ATOM   7951   CG PRO   318      55.130   4.350  26.630  0.00  0.00           C 0
+ATOM   8118    O PRO   328      57.130   8.180  27.020  0.00  0.00           O 0
+ATOM   8111   CB PRO   328      56.450   7.780  30.210  0.00  0.00           C 0
+ATOM   8748   CE MET   369      52.290   3.240  29.970  0.00  0.00           C 0
+ATOM   7948   CB PRO   318      56.210   4.720  27.720  0.00  0.00           C 0
+ATOM   8679    O GLN   365      48.710   1.880  28.240  0.44  2.14           O 0
+ATOM   8674  OE1 GLN   365      46.380   4.640  29.250  0.76  5.36           O 0
+ATOM   8720   CG ARG   368      46.160   3.630  24.890  0.00  0.00           C 0
+ATOM   8771  OG1 THR   371      47.900   0.230  20.730  0.38  6.43           O 0
+ATOM   8712    O THR   367      48.190  -0.190  23.380  0.00  0.00           O 0
+ATOM   8705  OG1 THR   367      45.100  -0.040  25.780  0.86  6.43           O 0
+ATOM   8723   CD ARG   368      45.580   4.940  25.420  0.00  0.00           C 0
+ATOM   8726   NE ARG   368      44.100   4.830  25.300  0.00  0.00           N 0
+ATOM   8813   CZ ARG   373      47.950   7.870  18.370  0.00  0.00           C 0
+ATOM   8802   CB ARG   373      52.400   7.330  16.830  0.00  0.00           C 0
+ATOM   8715   CA ARG   368      48.430   2.400  24.550  0.00  0.00           C 0
+ATOM   8744   CG MET   369      52.420   2.130  27.490  0.00  0.00           C 0
+TER
+END

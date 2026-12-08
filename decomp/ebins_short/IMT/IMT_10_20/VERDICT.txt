@@ -1,0 +1,5 @@
+=== IMT_10_20 matched MM/GBSA (protein_B_vs_AC, 10-20 ns) ===
+holo IMT   = -109.69 kcal/mol
+apo         = -127.90 kcal/mol
+ddG = holo - apo = +18.21 kcal/mol
+NO RESTORE (ligand does not strengthen the interface)

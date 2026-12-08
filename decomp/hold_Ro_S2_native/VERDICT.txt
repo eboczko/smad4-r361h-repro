@@ -1,0 +1,5 @@
+=== hold_Ro_S2_native matched MM/GBSA (protein_B_vs_AC, 20-50 ns) ===
+holo R31   = -114.92 kcal/mol
+apo         = -125.82 kcal/mol
+ddG = holo - apo = +10.90 kcal/mol
+NO RESTORE (ligand does not strengthen the interface)

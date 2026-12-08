@@ -1,0 +1,5 @@
+=== GOP_S1_178 matched MM/GBSA (protein_B_vs_AC, 20-100 ns) ===
+holo GOP   = -88.27 kcal/mol
+apo         = -97.18 kcal/mol
+ddG = holo - apo = +8.91 kcal/mol
+NO RESTORE (ligand does not strengthen the interface)

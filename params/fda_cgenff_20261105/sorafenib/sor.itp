@@ -1,0 +1,412 @@
+; Created by cgenff_charmm2gmx.py
+
+[ moleculetype ]
+; Name			   nrexcl
+SOR				 3
+
+[ atoms ]
+;	 nr		  type	resnr residue  atom   cgnr	   charge		mass  typeB    chargeB		massB
+; residue	 1 SOR rtp SOR q	qsum
+     1      CG331      1  SOR     C1      1     -0.100     12.011   ;
+     2      NG2S1      1  SOR     N1      2     -0.357     14.007   ;
+     3      CG2O1      1  SOR     C2      3      0.447     12.011   ;
+     4      OG2D1      1  SOR     O1      4     -0.461     15.999   ;
+     5     CG2R61      1  SOR     C3      5      0.070     12.011   ;
+     6     CG2R61      1  SOR     C4      6     -0.064     12.011   ;
+     7     CG2R61      1  SOR     C5      7      0.226     12.011   ;
+     8      OG301      1  SOR     O2      8     -0.436     15.999   ;
+     9     CG2R61      1  SOR     C6      9      0.218     12.011   ;
+    10     CG2R61      1  SOR     C7     10     -0.116     12.011   ;
+    11     CG2R61      1  SOR     C8     11     -0.116     12.011   ;
+    12     CG2R61      1  SOR     C9     12      0.084     12.011   ;
+    13      NG2S1      1  SOR     N2     13     -0.525     14.007   ;
+    14      CG2O6      1  SOR    C10     14      0.886     12.011   ;
+    15      OG2D1      1  SOR     O3     15     -0.594     15.999   ;
+    16      NG2S1      1  SOR     N3     16     -0.525     14.007   ;
+    17     CG2R61      1  SOR    C11     17      0.110     12.011   ;
+    18     CG2R61      1  SOR    C12     18     -0.119     12.011   ;
+    19     CG2R61      1  SOR    C13     19     -0.080     12.011   ;
+    20     CG2R61      1  SOR    C14     20      0.095     12.011   ;
+    21      CLGR1      1  SOR     CL     21     -0.117     35.453   ;
+    22     CG2R61      1  SOR    C15     22     -0.205     12.011   ;
+    23      CG302      1  SOR    C16     23      0.581     12.011   ;
+    24       FGA3      1  SOR     F1     24     -0.176     18.998   ;
+    25       FGA3      1  SOR     F2     25     -0.176     18.998   ;
+    26       FGA3      1  SOR     F3     26     -0.176     18.998   ;
+    27     CG2R61      1  SOR    C17     27     -0.035     12.011   ;
+    28     CG2R61      1  SOR    C18     28     -0.116     12.011   ;
+    29     CG2R61      1  SOR    C19     29     -0.116     12.011   ;
+    30     CG2R61      1  SOR    C20     30     -0.123     12.011   ;
+    31     CG2R61      1  SOR    C21     31      0.164     12.011   ;
+    32     NG2R60      1  SOR     N4     32     -0.514     14.007   ;
+    33       HGA3      1  SOR     H1     33      0.090      1.008   ;
+    34       HGA3      1  SOR     H2     34      0.090      1.008   ;
+    35       HGA3      1  SOR     H3     35      0.090      1.008   ;
+    36       HGP1      1  SOR     H4     36      0.306      1.008   ;
+    37      HGR61      1  SOR     H5     37      0.116      1.008   ;
+    38      HGR61      1  SOR     H6     38      0.116      1.008   ;
+    39      HGR61      1  SOR     H7     39      0.116      1.008   ;
+    40       HGP1      1  SOR     H8     40      0.295      1.008   ;
+    41       HGP1      1  SOR     H9     41      0.295      1.008   ;
+    42      HGR61      1  SOR    H10     42      0.116      1.008   ;
+    43      HGR62      1  SOR    H11     43      0.150      1.008   ;
+    44      HGR61      1  SOR    H12     44      0.116      1.008   ;
+    45      HGR61      1  SOR    H13     45      0.116      1.008   ;
+    46      HGR61      1  SOR    H14     46      0.116      1.008   ;
+    47      HGR61      1  SOR    H15     47      0.116      1.008   ;
+    48      HGR62      1  SOR    H16     48      0.122      1.008   ;
+
+[ bonds ]
+;	ai	  aj funct			  c0			c1			  c2			c3
+    1     2	 1 ;       CG331      NG2S1
+    1    33	 1 ;       CG331       HGA3
+    1    34	 1 ;       CG331       HGA3
+    1    35	 1 ;       CG331       HGA3
+    2     3	 1 ;       NG2S1      CG2O1
+    2    36	 1 ;       NG2S1       HGP1
+    3     4	 1 ;       CG2O1      OG2D1
+    3     5	 1 ;       CG2O1     CG2R61
+    5     6	 1 ;      CG2R61     CG2R61
+    5    32	 1 ;      CG2R61     NG2R60
+    6     7	 1 ;      CG2R61     CG2R61
+    6    37	 1 ;      CG2R61      HGR61
+    7     8	 1 ;      CG2R61      OG301
+    7    30	 1 ;      CG2R61     CG2R61
+    8     9	 1 ;       OG301     CG2R61
+    9    10	 1 ;      CG2R61     CG2R61
+    9    29	 1 ;      CG2R61     CG2R61
+   10    11	 1 ;      CG2R61     CG2R61
+   10    38	 1 ;      CG2R61      HGR61
+   11    12	 1 ;      CG2R61     CG2R61
+   11    39	 1 ;      CG2R61      HGR61
+   12    13	 1 ;      CG2R61      NG2S1
+   12    28	 1 ;      CG2R61     CG2R61
+   13    14	 1 ;       NG2S1      CG2O6
+   13    40	 1 ;       NG2S1       HGP1
+   14    15	 1 ;       CG2O6      OG2D1
+   14    16	 1 ;       CG2O6      NG2S1
+   16    17	 1 ;       NG2S1     CG2R61
+   16    41	 1 ;       NG2S1       HGP1
+   17    18	 1 ;      CG2R61     CG2R61
+   17    27	 1 ;      CG2R61     CG2R61
+   18    19	 1 ;      CG2R61     CG2R61
+   18    42	 1 ;      CG2R61      HGR61
+   19    20	 1 ;      CG2R61     CG2R61
+   19    43	 1 ;      CG2R61      HGR62
+   20    21	 1 ;      CG2R61      CLGR1
+   20    22	 1 ;      CG2R61     CG2R61
+   22    23	 1 ;      CG2R61      CG302
+   22    27	 1 ;      CG2R61     CG2R61
+   23    24	 1 ;       CG302       FGA3
+   23    25	 1 ;       CG302       FGA3
+   23    26	 1 ;       CG302       FGA3
+   27    44	 1 ;      CG2R61      HGR61
+   28    29	 1 ;      CG2R61     CG2R61
+   28    45	 1 ;      CG2R61      HGR61
+   29    46	 1 ;      CG2R61      HGR61
+   30    31	 1 ;      CG2R61     CG2R61
+   30    47	 1 ;      CG2R61      HGR61
+   31    32	 1 ;      CG2R61     NG2R60
+   31    48	 1 ;      CG2R61      HGR62
+
+[ pairs ]
+;	ai	  aj funct			  c0			c1			  c2			c3
+    1     4	 1
+    1     5	 1
+    2     6	 1
+    2    32	 1
+    3    33	 1
+    3    34	 1
+    3    35	 1
+    3     7	 1
+    3    37	 1
+    3    31	 1
+    4    36	 1
+    4     6	 1
+    4    32	 1
+    5    36	 1
+    5     8	 1
+    5    30	 1
+    5    48	 1
+    6    31	 1
+    6     9	 1
+    6    47	 1
+    7    32	 1
+    7    10	 1
+    7    29	 1
+    7    48	 1
+    8    37	 1
+    8    31	 1
+    8    47	 1
+    8    11	 1
+    8    38	 1
+    8    28	 1
+    8    46	 1
+    9    30	 1
+    9    12	 1
+    9    39	 1
+    9    45	 1
+   10    28	 1
+   10    46	 1
+   10    13	 1
+   11    29	 1
+   11    14	 1
+   11    40	 1
+   11    45	 1
+   12    38	 1
+   12    15	 1
+   12    16	 1
+   12    46	 1
+   13    39	 1
+   13    29	 1
+   13    45	 1
+   13    17	 1
+   13    41	 1
+   14    28	 1
+   14    18	 1
+   14    27	 1
+   15    40	 1
+   15    17	 1
+   15    41	 1
+   16    40	 1
+   16    19	 1
+   16    42	 1
+   16    22	 1
+   16    44	 1
+   17    20	 1
+   17    43	 1
+   17    23	 1
+   18    41	 1
+   18    22	 1
+   18    44	 1
+   18    21	 1
+   19    27	 1
+   19    23	 1
+   20    42	 1
+   20    24	 1
+   20    25	 1
+   20    26	 1
+   20    44	 1
+   21    43	 1
+   21    23	 1
+   21    27	 1
+   22    43	 1
+   23    44	 1
+   24    27	 1
+   25    27	 1
+   26    27	 1
+   27    41	 1
+   27    42	 1
+   28    39	 1
+   28    40	 1
+   29    38	 1
+   30    37	 1
+   32    37	 1
+   32    47	 1
+   33    36	 1
+   34    36	 1
+   35    36	 1
+   38    39	 1
+   42    43	 1
+   45    46	 1
+   47    48	 1
+
+[ angles ]
+;	ai	  aj	ak funct			c0			  c1			c2			  c3
+    2     1    33	5 ;      NG2S1      CG331       HGA3
+    2     1    34	5 ;      NG2S1      CG331       HGA3
+    2     1    35	5 ;      NG2S1      CG331       HGA3
+   33     1    34	5 ;       HGA3      CG331       HGA3
+   33     1    35	5 ;       HGA3      CG331       HGA3
+   34     1    35	5 ;       HGA3      CG331       HGA3
+    1     2     3	5 ;      CG331      NG2S1      CG2O1
+    1     2    36	5 ;      CG331      NG2S1       HGP1
+    3     2    36	5 ;      CG2O1      NG2S1       HGP1
+    2     3     4	5 ;      NG2S1      CG2O1      OG2D1
+    2     3     5	5 ;      NG2S1      CG2O1     CG2R61
+    4     3     5	5 ;      OG2D1      CG2O1     CG2R61
+    3     5     6	5 ;      CG2O1     CG2R61     CG2R61
+    3     5    32	5 ;      CG2O1     CG2R61     NG2R60
+    6     5    32	5 ;     CG2R61     CG2R61     NG2R60
+    5     6     7	5 ;     CG2R61     CG2R61     CG2R61
+    5     6    37	5 ;     CG2R61     CG2R61      HGR61
+    7     6    37	5 ;     CG2R61     CG2R61      HGR61
+    6     7     8	5 ;     CG2R61     CG2R61      OG301
+    6     7    30	5 ;     CG2R61     CG2R61     CG2R61
+    8     7    30	5 ;      OG301     CG2R61     CG2R61
+    7     8     9	5 ;     CG2R61      OG301     CG2R61
+    8     9    10	5 ;      OG301     CG2R61     CG2R61
+    8     9    29	5 ;      OG301     CG2R61     CG2R61
+   10     9    29	5 ;     CG2R61     CG2R61     CG2R61
+    9    10    11	5 ;     CG2R61     CG2R61     CG2R61
+    9    10    38	5 ;     CG2R61     CG2R61      HGR61
+   11    10    38	5 ;     CG2R61     CG2R61      HGR61
+   10    11    12	5 ;     CG2R61     CG2R61     CG2R61
+   10    11    39	5 ;     CG2R61     CG2R61      HGR61
+   12    11    39	5 ;     CG2R61     CG2R61      HGR61
+   11    12    13	5 ;     CG2R61     CG2R61      NG2S1
+   11    12    28	5 ;     CG2R61     CG2R61     CG2R61
+   13    12    28	5 ;      NG2S1     CG2R61     CG2R61
+   12    13    14	5 ;     CG2R61      NG2S1      CG2O6
+   12    13    40	5 ;     CG2R61      NG2S1       HGP1
+   14    13    40	5 ;      CG2O6      NG2S1       HGP1
+   13    14    15	5 ;      NG2S1      CG2O6      OG2D1
+   13    14    16	5 ;      NG2S1      CG2O6      NG2S1
+   15    14    16	5 ;      OG2D1      CG2O6      NG2S1
+   14    16    17	5 ;      CG2O6      NG2S1     CG2R61
+   14    16    41	5 ;      CG2O6      NG2S1       HGP1
+   17    16    41	5 ;     CG2R61      NG2S1       HGP1
+   16    17    18	5 ;      NG2S1     CG2R61     CG2R61
+   16    17    27	5 ;      NG2S1     CG2R61     CG2R61
+   18    17    27	5 ;     CG2R61     CG2R61     CG2R61
+   17    18    19	5 ;     CG2R61     CG2R61     CG2R61
+   17    18    42	5 ;     CG2R61     CG2R61      HGR61
+   19    18    42	5 ;     CG2R61     CG2R61      HGR61
+   18    19    20	5 ;     CG2R61     CG2R61     CG2R61
+   18    19    43	5 ;     CG2R61     CG2R61      HGR62
+   20    19    43	5 ;     CG2R61     CG2R61      HGR62
+   19    20    21	5 ;     CG2R61     CG2R61      CLGR1
+   19    20    22	5 ;     CG2R61     CG2R61     CG2R61
+   21    20    22	5 ;      CLGR1     CG2R61     CG2R61
+   20    22    23	5 ;     CG2R61     CG2R61      CG302
+   20    22    27	5 ;     CG2R61     CG2R61     CG2R61
+   23    22    27	5 ;      CG302     CG2R61     CG2R61
+   22    23    24	5 ;     CG2R61      CG302       FGA3
+   22    23    25	5 ;     CG2R61      CG302       FGA3
+   22    23    26	5 ;     CG2R61      CG302       FGA3
+   24    23    25	5 ;       FGA3      CG302       FGA3
+   24    23    26	5 ;       FGA3      CG302       FGA3
+   25    23    26	5 ;       FGA3      CG302       FGA3
+   22    27    17	5 ;     CG2R61     CG2R61     CG2R61
+   22    27    44	5 ;     CG2R61     CG2R61      HGR61
+   17    27    44	5 ;     CG2R61     CG2R61      HGR61
+   12    28    29	5 ;     CG2R61     CG2R61     CG2R61
+   12    28    45	5 ;     CG2R61     CG2R61      HGR61
+   29    28    45	5 ;     CG2R61     CG2R61      HGR61
+   28    29     9	5 ;     CG2R61     CG2R61     CG2R61
+   28    29    46	5 ;     CG2R61     CG2R61      HGR61
+    9    29    46	5 ;     CG2R61     CG2R61      HGR61
+    7    30    31	5 ;     CG2R61     CG2R61     CG2R61
+    7    30    47	5 ;     CG2R61     CG2R61      HGR61
+   31    30    47	5 ;     CG2R61     CG2R61      HGR61
+   30    31    32	5 ;     CG2R61     CG2R61     NG2R60
+   30    31    48	5 ;     CG2R61     CG2R61      HGR62
+   32    31    48	5 ;     NG2R60     CG2R61      HGR62
+   31    32     5	5 ;     CG2R61     NG2R60     CG2R61
+
+[ dihedrals ]
+;	ai	  aj	ak	  al funct			  c0			c1			  c2			c3			  c4			c5
+   33     1     2     3	 9 ;       HGA3      CG331      NG2S1      CG2O1
+   33     1     2    36	 9 ;       HGA3      CG331      NG2S1       HGP1
+   34     1     2     3	 9 ;       HGA3      CG331      NG2S1      CG2O1
+   34     1     2    36	 9 ;       HGA3      CG331      NG2S1       HGP1
+   35     1     2     3	 9 ;       HGA3      CG331      NG2S1      CG2O1
+   35     1     2    36	 9 ;       HGA3      CG331      NG2S1       HGP1
+    1     2     3     4	 9 ;      CG331      NG2S1      CG2O1      OG2D1
+    1     2     3     5	 9 ;      CG331      NG2S1      CG2O1     CG2R61
+   36     2     3     4	 9 ;       HGP1      NG2S1      CG2O1      OG2D1
+   36     2     3     5	 9 ;       HGP1      NG2S1      CG2O1     CG2R61
+    2     3     5     6	 9 ;      NG2S1      CG2O1     CG2R61     CG2R61
+    2     3     5    32	 9 ;      NG2S1      CG2O1     CG2R61     NG2R60
+    4     3     5     6	 9 ;      OG2D1      CG2O1     CG2R61     CG2R61
+    4     3     5    32	 9 ;      OG2D1      CG2O1     CG2R61     NG2R60
+    3     5     6     7	 9 ;      CG2O1     CG2R61     CG2R61     CG2R61
+    3     5     6    37	 9 ;      CG2O1     CG2R61     CG2R61      HGR61
+   32     5     6     7	 9 ;     NG2R60     CG2R61     CG2R61     CG2R61
+   32     5     6    37	 9 ;     NG2R60     CG2R61     CG2R61      HGR61
+    3     5    32    31	 9 ;      CG2O1     CG2R61     NG2R60     CG2R61
+    6     5    32    31	 9 ;     CG2R61     CG2R61     NG2R60     CG2R61
+    5     6     7     8	 9 ;     CG2R61     CG2R61     CG2R61      OG301
+    5     6     7    30	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   37     6     7     8	 9 ;      HGR61     CG2R61     CG2R61      OG301
+   37     6     7    30	 9 ;      HGR61     CG2R61     CG2R61     CG2R61
+    6     7     8     9	 9 ;     CG2R61     CG2R61      OG301     CG2R61
+   30     7     8     9	 9 ;     CG2R61     CG2R61      OG301     CG2R61
+    6     7    30    31	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+    6     7    30    47	 9 ;     CG2R61     CG2R61     CG2R61      HGR61
+    8     7    30    31	 9 ;      OG301     CG2R61     CG2R61     CG2R61
+    8     7    30    47	 9 ;      OG301     CG2R61     CG2R61      HGR61
+    7     8     9    10	 9 ;     CG2R61      OG301     CG2R61     CG2R61
+    7     8     9    29	 9 ;     CG2R61      OG301     CG2R61     CG2R61
+    8     9    10    11	 9 ;      OG301     CG2R61     CG2R61     CG2R61
+    8     9    10    38	 9 ;      OG301     CG2R61     CG2R61      HGR61
+   29     9    10    11	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   29     9    10    38	 9 ;     CG2R61     CG2R61     CG2R61      HGR61
+    8     9    29    28	 9 ;      OG301     CG2R61     CG2R61     CG2R61
+    8     9    29    46	 9 ;      OG301     CG2R61     CG2R61      HGR61
+   10     9    29    28	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   10     9    29    46	 9 ;     CG2R61     CG2R61     CG2R61      HGR61
+    9    10    11    12	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+    9    10    11    39	 9 ;     CG2R61     CG2R61     CG2R61      HGR61
+   38    10    11    12	 9 ;      HGR61     CG2R61     CG2R61     CG2R61
+   38    10    11    39	 9 ;      HGR61     CG2R61     CG2R61      HGR61
+   10    11    12    13	 9 ;     CG2R61     CG2R61     CG2R61      NG2S1
+   10    11    12    28	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   39    11    12    13	 9 ;      HGR61     CG2R61     CG2R61      NG2S1
+   39    11    12    28	 9 ;      HGR61     CG2R61     CG2R61     CG2R61
+   11    12    13    14	 9 ;     CG2R61     CG2R61      NG2S1      CG2O6
+   11    12    13    40	 9 ;     CG2R61     CG2R61      NG2S1       HGP1
+   28    12    13    14	 9 ;     CG2R61     CG2R61      NG2S1      CG2O6
+   28    12    13    40	 9 ;     CG2R61     CG2R61      NG2S1       HGP1
+   11    12    28    29	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   11    12    28    45	 9 ;     CG2R61     CG2R61     CG2R61      HGR61
+   13    12    28    29	 9 ;      NG2S1     CG2R61     CG2R61     CG2R61
+   13    12    28    45	 9 ;      NG2S1     CG2R61     CG2R61      HGR61
+   12    13    14    15	 9 ;     CG2R61      NG2S1      CG2O6      OG2D1
+   12    13    14    16	 9 ;     CG2R61      NG2S1      CG2O6      NG2S1
+   40    13    14    15	 9 ;       HGP1      NG2S1      CG2O6      OG2D1
+   40    13    14    16	 9 ;       HGP1      NG2S1      CG2O6      NG2S1
+   13    14    16    17	 9 ;      NG2S1      CG2O6      NG2S1     CG2R61
+   13    14    16    41	 9 ;      NG2S1      CG2O6      NG2S1       HGP1
+   15    14    16    17	 9 ;      OG2D1      CG2O6      NG2S1     CG2R61
+   15    14    16    41	 9 ;      OG2D1      CG2O6      NG2S1       HGP1
+   14    16    17    18	 9 ;      CG2O6      NG2S1     CG2R61     CG2R61
+   14    16    17    27	 9 ;      CG2O6      NG2S1     CG2R61     CG2R61
+   41    16    17    18	 9 ;       HGP1      NG2S1     CG2R61     CG2R61
+   41    16    17    27	 9 ;       HGP1      NG2S1     CG2R61     CG2R61
+   16    17    18    19	 9 ;      NG2S1     CG2R61     CG2R61     CG2R61
+   16    17    18    42	 9 ;      NG2S1     CG2R61     CG2R61      HGR61
+   27    17    18    19	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   27    17    18    42	 9 ;     CG2R61     CG2R61     CG2R61      HGR61
+   16    17    27    22	 9 ;      NG2S1     CG2R61     CG2R61     CG2R61
+   16    17    27    44	 9 ;      NG2S1     CG2R61     CG2R61      HGR61
+   18    17    27    22	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   18    17    27    44	 9 ;     CG2R61     CG2R61     CG2R61      HGR61
+   17    18    19    20	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   17    18    19    43	 9 ;     CG2R61     CG2R61     CG2R61      HGR62
+   42    18    19    20	 9 ;      HGR61     CG2R61     CG2R61     CG2R61
+   42    18    19    43	 9 ;      HGR61     CG2R61     CG2R61      HGR62
+   18    19    20    21	 9 ;     CG2R61     CG2R61     CG2R61      CLGR1
+   18    19    20    22	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   43    19    20    21	 9 ;      HGR62     CG2R61     CG2R61      CLGR1
+   43    19    20    22	 9 ;      HGR62     CG2R61     CG2R61     CG2R61
+   19    20    22    23	 9 ;     CG2R61     CG2R61     CG2R61      CG302
+   19    20    22    27	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   21    20    22    23	 9 ;      CLGR1     CG2R61     CG2R61      CG302
+   21    20    22    27	 9 ;      CLGR1     CG2R61     CG2R61     CG2R61
+   20    22    23    24	 9 ;     CG2R61     CG2R61      CG302       FGA3
+   20    22    23    25	 9 ;     CG2R61     CG2R61      CG302       FGA3
+   20    22    23    26	 9 ;     CG2R61     CG2R61      CG302       FGA3
+   27    22    23    24	 9 ;     CG2R61     CG2R61      CG302       FGA3
+   27    22    23    25	 9 ;     CG2R61     CG2R61      CG302       FGA3
+   27    22    23    26	 9 ;     CG2R61     CG2R61      CG302       FGA3
+   20    22    27    17	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   20    22    27    44	 9 ;     CG2R61     CG2R61     CG2R61      HGR61
+   23    22    27    17	 9 ;      CG302     CG2R61     CG2R61     CG2R61
+   23    22    27    44	 9 ;      CG302     CG2R61     CG2R61      HGR61
+   12    28    29     9	 9 ;     CG2R61     CG2R61     CG2R61     CG2R61
+   12    28    29    46	 9 ;     CG2R61     CG2R61     CG2R61      HGR61
+   45    28    29     9	 9 ;      HGR61     CG2R61     CG2R61     CG2R61
+   45    28    29    46	 9 ;      HGR61     CG2R61     CG2R61      HGR61
+    7    30    31    32	 9 ;     CG2R61     CG2R61     CG2R61     NG2R60
+    7    30    31    48	 9 ;     CG2R61     CG2R61     CG2R61      HGR62
+   47    30    31    32	 9 ;      HGR61     CG2R61     CG2R61     NG2R60
+   47    30    31    48	 9 ;      HGR61     CG2R61     CG2R61      HGR62
+   30    31    32     5	 9 ;     CG2R61     CG2R61     NG2R60     CG2R61
+   48    31    32     5	 9 ;      HGR62     CG2R61     NG2R60     CG2R61
+
+[ dihedrals ]
+;	ai	  aj	ak	  al funct			  c0			c1			  c2			c3
+    3     5     2     4	 2
+   14    13    16    15	 2
+

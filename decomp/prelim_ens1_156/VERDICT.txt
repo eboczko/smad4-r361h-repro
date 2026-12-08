@@ -1,0 +1,5 @@
+=== ens1_156_prelim matched MM/GBSA (protein_B_vs_AC, 5-20 ns) ===
+holo R31   = -143.06 kcal/mol
+apo         = -112.94 kcal/mol
+ddG = holo - apo = -30.12 kcal/mol
+RESTORE

@@ -1,0 +1,5 @@
+=== NIL_110_120 matched MM/GBSA (protein_B_vs_AC, 110-120 ns) ===
+holo NIL   = -125.35 kcal/mol
+apo         = -86.79 kcal/mol
+ddG = holo - apo = -38.56 kcal/mol
+RESTORE

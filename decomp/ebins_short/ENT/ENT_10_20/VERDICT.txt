@@ -1,0 +1,5 @@
+=== ENT_10_20 matched MM/GBSA (protein_B_vs_AC, 10-20 ns) ===
+holo ENT   = -119.63 kcal/mol
+apo         = -127.90 kcal/mol
+ddG = holo - apo = +8.27 kcal/mol
+NO RESTORE (ligand does not strengthen the interface)

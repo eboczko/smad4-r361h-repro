@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : -0.0015
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9125
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4790
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 15.1429
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 234.2324
+HEADER 10 - Pocket volume (convex hull)       : 3.4596
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1875
+ATOM   7247  CD1 LEU   273      50.500   1.750  -6.590  0.00  0.00           C 0
+ATOM   7098   CB PRO   263      52.460  -3.230  -6.380  0.00  0.00           C 0
+ATOM   7096   CA PRO   263      52.650  -2.260  -5.220  0.00  0.00           C 0
+ATOM   6862  OE1 GLU   246      46.140  -1.120  -1.450  0.00  0.00           O 0
+ATOM   7106    N SER   264      52.290  -2.960  -2.860  0.48  2.19           N 0
+ATOM   7113   OG SER   264      51.560  -2.140  -0.230  0.50  4.29           O 0
+ATOM   7242   CB LEU   273      49.670   3.030  -4.620  0.00  0.00           C 0
+ATOM   7116    O SER   264      52.310  -5.690  -3.030  0.73  7.50           O 0
+ATOM   6863  OE2 GLU   246      46.250  -2.640   0.190  0.69  5.36           O 0
+ATOM   7110   CB SER   264      51.590  -3.530  -0.500  0.00  0.00           C 0
+ATOM   7211    O CYS   270      52.080   1.550   0.180  0.19  1.07           O 0
+ATOM   7270  CD2 LEU   274      47.600   2.160   0.460  0.00  0.00           C 0
+ATOM   7091    O ASP   262      53.240   0.420  -4.220  0.00  0.00           O 0
+TER
+END
