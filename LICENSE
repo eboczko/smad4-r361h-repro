@@ -1,0 +1,26 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Evan Boczko
+
+The data, structures, simulation inputs, parameter files, result tables and
+documentation in this repository that are the authors' own work are licensed
+under the Creative Commons Attribution 4.0 International License.
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the license, and
+indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+SCOPE AND EXCEPTIONS
+
+1. The scripts in scripts/ are licensed separately under the MIT License; see
+   LICENSE-SCRIPTS.
+
+2. This repository redistributes third-party material that is NOT covered by
+   this license and remains subject to its own terms, including the CHARMM36
+   force field port in forcefield/, parameters derived from the CGenFF server
+   in params/, and coordinates derived from PDB entry 1U7F. See THIRD_PARTY.md.
+   Where this license and a third party's terms conflict, the third party's
+   terms govern that material.

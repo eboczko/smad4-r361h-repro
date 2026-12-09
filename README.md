@@ -126,6 +126,17 @@ GROMACS 2025.4 · CHARMM36 Jul-2022 + CGenFF 4.6 · charmm2gmx 0.7.dev45 · PyMO
 the version split — the protein force field here is the CGenFF **4.6** port, while the
 ligand parameters were generated on CGenFF **5.0**.
 
+## Licence
+
+- **Data, structures, inputs, parameters, tables and documentation** — CC BY 4.0 (`LICENSE`).
+- **Scripts** (`scripts/`) — MIT (`LICENSE-SCRIPTS`).
+- **Third-party material is excluded from both** and keeps its own terms: the CHARMM36
+  force field port in `forcefield/`, CGenFF-server-derived parameters in `params/`, and
+  coordinates derived from PDB 1U7F. See `THIRD_PARTY.md` — it also flags an open question
+  about whether CGenFF server output may be redistributed at all.
+
+Cite via `CITATION.cff`.
+
 ## Citing the structure and force field
 
 - Chacko et al., *Mol Cell* 2004, 15:813–823 (PDB 1U7F).

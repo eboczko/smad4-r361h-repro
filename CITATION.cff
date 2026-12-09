@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this deposit, please cite the manuscript below."
+title: "SMAD4(R361H)-SMAD3 restoration - reproducibility deposit"
+abstract: >-
+  Inputs, force field, run settings, ligand parameters, docking screen and
+  per-residue MM/GBSA decomposition for the molecular-dynamics systems behind
+  an in-silico study of FDA-approved drugs that restore the SMAD4(R361H)-SMAD3
+  tumor-suppressor complex.
+type: dataset
+authors:
+  - family-names: Boczko
+    given-names: Evan
+repository-code: "https://github.com/eboczko/smad4-r361h-repro"
+license: CC-BY-4.0
+version: "2.0"
+date-released: 2026-12-08
+keywords:
+  - SMAD4
+  - R361H
+  - molecular dynamics
+  - MM/GBSA
+  - drug repurposing
+# TODO before submission: add the Zenodo DOI for the trajectory deposit, e.g.
+# identifiers:
+#   - type: doi
+#     value: 10.5281/zenodo.XXXXXXX
+#     description: Trajectories and raw MM/GBSA output
+preferred-citation:
+  type: article
+  title: >-
+    In-silico repurposing of FDA-approved drugs to restore the
+    SMAD4(R361H)-SMAD3 tumor-suppressor complex
+  authors:
+    - family-names: Boczko
+      given-names: Evan
+  year: 2026
